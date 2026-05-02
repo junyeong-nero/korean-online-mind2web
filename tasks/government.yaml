@@ -1,0 +1,400 @@
+tasks:
+  - task_id: kr-gov24-001
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '주민등록등본' 서비스를 검색하고 발급 방법과 필요 서류를 확인해줘."
+    task_en: "Search for the 'resident registration certificate' service on Gov24 and check the issuance method and required documents."
+    level: easy
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-002
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '가족관계증명서' 온라인 발급 서비스 페이지로 이동해서 신청 절차를 확인해줘."
+    task_en: "Go to the online issuance service page for 'family relationship certificate' on Gov24 and check the application process."
+    level: easy
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-003
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '건강보험료 납부확인서' 발급 서비스를 검색하고 온라인 신청 방법을 확인해줘."
+    task_en: "Search for the 'health insurance premium payment confirmation' issuance service on Gov24 and check the online application method."
+    level: medium
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-004
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '운전면허 갱신' 관련 민원 서비스를 검색하고 갱신 조건과 신청 방법을 확인해줘."
+    task_en: "Search for 'driver's license renewal' related civil services on Gov24 and check the renewal conditions and application method."
+    level: medium
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-005
+    website: gov.kr
+    domain: government
+    task: "정부24 인기 서비스 목록에서 상위 5개 민원 서비스를 확인하고 첫 번째 서비스 상세 페이지로 이동해줘."
+    task_en: "Check the top 5 civil services in the popular services list on Gov24 and go to the detail page of the first service."
+    level: easy
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-006
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '출생신고' 온라인 서비스를 찾아서 신청 가능 조건과 필요 서류 목록을 상세히 확인해줘."
+    task_en: "Find the 'birth registration' online service on Gov24 and check the eligibility conditions and list of required documents in detail."
+    level: medium
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-007
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '국가유공자' 관련 혜택 정보를 검색하고 신청 가능한 서비스 목록을 확인해줘."
+    task_en: "Search for 'national merit recipient' related benefit information on Gov24 and check the list of applicable services."
+    level: hard
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-008
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '전입신고' 서비스를 찾아 온라인 신청 절차와 처리 기간을 확인해줘."
+    task_en: "Find the 'move-in registration' service on Gov24 and check the online application process and processing period."
+    level: medium
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-009
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '여권 발급' 관련 서비스 페이지로 이동해서 일반 여권과 긴급 여권의 차이점과 신청 방법을 확인해줘."
+    task_en: "Go to the 'passport issuance' service page on Gov24 and check the differences between a regular and emergency passport and the application method."
+    level: hard
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-010
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '사업자등록증명' 발급 서비스를 검색하고 온라인 발급 절차와 수수료를 확인해줘."
+    task_en: "Search for the 'business registration certificate' issuance service on Gov24 and check the online issuance process and fees."
+    level: medium
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-011
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '복지 서비스' 탭으로 이동해서 '저소득층 지원' 관련 혜택 목록을 확인해줘."
+    task_en: "Go to the 'Welfare Services' tab on Gov24 and check the list of benefits related to 'low-income household support'."
+    level: medium
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-012
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '인감증명서' 발급 서비스를 찾아 온라인 신청 가능 여부와 오프라인 신청 방법을 비교해서 확인해줘."
+    task_en: "Find the 'personal seal certificate' issuance service on Gov24 and compare online availability with offline application methods."
+    level: hard
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-013
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '국가 자격증' 조회 서비스를 찾아서 특정 자격증 종목 검색 방법을 확인해줘."
+    task_en: "Find the 'national qualification' search service on Gov24 and check how to search for a specific qualification."
+    level: easy
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-014
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '보조금 24' 서비스로 이동해서 육아 관련 보조금 목록을 확인하고 신청 가능한 항목을 찾아줘."
+    task_en: "Go to the 'Subsidy 24' service on Gov24 and check the list of childcare-related subsidies to find items available for application."
+    level: hard
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-015
+    website: gov.kr
+    domain: government
+    task: "정부24 고객센터 FAQ 페이지로 이동해서 '인증서' 관련 자주 묻는 질문 카테고리를 찾아 안내 글 목록을 확인해줘."
+    task_en: "Go to the Government 24 customer service FAQ page, find the 'certificate' related FAQ category, and check the list of guide articles."
+    level: easy
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-016
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '청년 정책' 카테고리로 이동해서 취업 지원 관련 서비스 목록을 확인하고 첫 번째 서비스 상세 내용을 확인해줘."
+    task_en: "Go to the 'Youth Policy' category on Gov24, check the list of job support services, and view the detail of the first service."
+    level: hard
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-017
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '토지대장' 열람 서비스를 검색하고 온라인 열람과 발급 절차의 차이를 확인해줘."
+    task_en: "Search for the 'land register' access service on Gov24 and check the difference between online viewing and issuance procedures."
+    level: medium
+    url: "https://www.gov.kr"
+
+  - task_id: kr-hometax-001
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 '종합소득세 신고' 안내 페이지로 이동해서 신고 기간과 대상자를 확인해줘."
+    task_en: "Go to the 'comprehensive income tax filing' guide page on Hometax and check the filing period and eligible taxpayers."
+    level: easy
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-002
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 부가가치세 신고 일정과 납부 기한을 조회하고 간이과세자와 일반과세자의 차이를 확인해줘."
+    task_en: "Look up the VAT filing schedule and payment deadlines on Hometax, and check the difference between simplified and regular taxpayers."
+    level: medium
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-003
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 '근로장려금' 신청 안내 페이지를 찾아서 신청 자격 요건과 지급 금액 기준을 확인해줘."
+    task_en: "Find the 'earned income tax credit' application guide page on Hometax and check the eligibility requirements and payment amount criteria."
+    level: medium
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-004
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 '세금 종류별 납부 기한' 안내 페이지로 이동해서 소득세, 법인세, 부가가치세 납부 기한을 각각 확인해줘."
+    task_en: "Go to the 'tax payment deadline by type' guide page on Hometax and check the deadlines for income tax, corporate tax, and VAT."
+    level: medium
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-005
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스 메인 화면에서 '세금 계산기' 서비스를 찾아서 양도소득세 계산 방법을 확인해줘."
+    task_en: "Find the 'tax calculator' service on the Hometax main screen and check how to calculate capital gains tax."
+    level: hard
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-006
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 연말정산 간소화 서비스 안내 페이지로 이동해서 자료 조회 가능 기간과 조회 항목을 확인해줘."
+    task_en: "Go to the year-end tax settlement simplified service guide page on Hometax and check the data inquiry period and available categories."
+    level: medium
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-007
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 '전자세금계산서' 발급 방법 안내 페이지를 찾아서 발급 대상과 발급 절차를 확인해줘."
+    task_en: "Find the guide page for 'electronic tax invoice' issuance on Hometax and check who is eligible and the issuance process."
+    level: hard
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-008
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스 고객센터 자주 묻는 질문에서 '현금영수증' 관련 FAQ를 찾아 사업자 등록 방법을 확인해줘."
+    task_en: "Find the 'cash receipt' related FAQ in the Hometax customer center FAQ and check the business registration method."
+    level: easy
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-009
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 '공익법인 공시' 페이지로 이동해서 특정 공익법인을 검색하고 재무 현황 자료를 확인해줘."
+    task_en: "Go to the 'public interest corporation disclosure' page on Hometax, search for a specific organization, and check the financial status data."
+    level: hard
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-010
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 '사업자등록 신청' 안내 페이지를 찾아 개인사업자와 법인사업자의 등록 절차 차이를 확인해줘."
+    task_en: "Find the 'business registration application' guide page on Hometax and check the difference in registration procedures between sole proprietors and corporations."
+    level: hard
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-nhis-001
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 '건강보험료 계산기' 서비스를 찾아서 직장가입자 보험료 계산 방법을 확인해줘."
+    task_en: "Find the 'health insurance premium calculator' service on the NHIS website and check how to calculate the premium for employed subscribers."
+    level: medium
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-002
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 '자격 득실 확인서' 발급 서비스를 찾아 온라인 발급 절차를 확인해줘."
+    task_en: "Find the 'qualification acquisition/loss certificate' issuance service on the NHIS website and check the online issuance process."
+    level: medium
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-003
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 '건강검진' 서비스 탭으로 이동해서 일반 건강검진 대상자 조건과 검진 항목을 확인해줘."
+    task_en: "Go to the 'health checkup' service tab on the NHIS website and check the eligibility conditions and checkup items for the general health screening."
+    level: medium
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-004
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 '피부양자 등록' 관련 안내 페이지를 찾아서 등록 요건과 신청 방법을 확인해줘."
+    task_en: "Find the guide page for 'dependent registration' on the NHIS website and check the registration requirements and application method."
+    level: hard
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-005
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 FAQ를 검색해 '지역가입자 보험료 산정 방법'에 관한 질문을 찾아 답변 내용을 확인해줘."
+    task_en: "Search the NHIS website FAQ for questions about 'how to calculate premiums for self-employed subscribers' and check the answer."
+    level: easy
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-006
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 '요양기관 찾기' 서비스로 이동해서 특정 지역(강남구)의 내과 병원을 검색해줘."
+    task_en: "Go to the 'find medical institution' service on the NHIS website and search for internal medicine clinics in a specific area (Gangnam-gu)."
+    level: medium
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-007
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 '임신·출산 진료비 지원' 서비스 안내 페이지를 찾아 지원 금액과 사용 방법을 확인해줘."
+    task_en: "Find the guide page for 'pregnancy and childbirth medical expense support' on the NHIS website and check the support amount and usage method."
+    level: hard
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-008
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 '장기요양 서비스' 탭으로 이동해서 장기요양등급 신청 방법과 등급 기준을 확인해줘."
+    task_en: "Go to the 'long-term care services' tab on the NHIS website and check the application method and grade criteria for long-term care grades."
+    level: hard
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-gov24-018
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '육아휴직' 관련 서비스를 검색하고 신청 자격과 급여 지급 기준을 확인해줘."
+    task_en: "Search for 'parental leave' related services on Government 24 and check the eligibility and payment criteria."
+    level: medium
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-019
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '건강보험료 납부확인서' 발급 서비스를 찾아 신청 절차와 수수료를 확인해줘."
+    task_en: "Find the 'health insurance premium payment certificate' issuance service on Government 24 and check the application procedure and fee."
+    level: medium
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-020
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '청년 정책' 카테고리로 이동해서 현재 신청 가능한 주거 지원 관련 사업 목록을 확인해줘."
+    task_en: "Go to the 'Youth Policy' category on Government 24 and check the list of currently available housing support programs."
+    level: easy
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-021
+    website: gov.kr
+    domain: government
+    task: "정부24에서 '사업자등록증명' 발급 서비스를 검색하고 인터넷 발급 절차와 본인인증 방법을 확인해줘."
+    task_en: "Search for the 'business registration certificate' issuance service on Government 24 and check the online issuance procedure and identity verification method."
+    level: hard
+    url: "https://www.gov.kr"
+
+  - task_id: kr-gov24-022
+    website: gov.kr
+    domain: government
+    task: "정부24 자주 찾는 서비스에서 '운전면허' 관련 민원 목록을 확인하고 면허증 재발급 신청 페이지로 이동해줘."
+    task_en: "Check the list of 'driver's license' related civil petitions in frequently used services on Government 24 and go to the license reissuance application page."
+    level: medium
+    url: "https://www.gov.kr"
+
+  - task_id: kr-hometax-011
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 '세금 신고' 메뉴에서 부가가치세 신고 안내 페이지를 찾아 신고 기한과 신고 대상을 확인해줘."
+    task_en: "Find the VAT filing guide page in the 'Tax Filing' menu on Hometax and check the filing deadline and eligible filers."
+    level: medium
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-012
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스 메인 페이지에서 '세금 계산기'를 찾아서 양도소득세 계산 페이지로 이동해줘."
+    task_en: "Find the 'Tax Calculator' on the Hometax main page and go to the capital gains tax calculation page."
+    level: easy
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-013
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 '현금영수증' 메뉴를 찾아 현금영수증 발급 수단 등록 안내 페이지로 이동해줘."
+    task_en: "Find the 'Cash Receipt' menu on Hometax and go to the guide page for registering a cash receipt issuance method."
+    level: easy
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-hometax-014
+    website: hometax.go.kr
+    domain: government
+    task: "홈택스에서 '국세 환급금 찾기' 서비스를 찾아 환급금 조회 방법과 미수령 환급금 신청 절차를 확인해줘."
+    task_en: "Find the 'National Tax Refund Finder' service on Hometax and check the refund inquiry method and unclaimed refund application procedure."
+    level: medium
+    url: "https://www.hometax.go.kr"
+
+  - task_id: kr-nhis-009
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 '건강검진 결과 조회' 서비스로 이동해서 일반 건강검진 항목과 주기를 확인해줘."
+    task_en: "Go to the 'health checkup result inquiry' service on the NHIS website and check the items and cycle of general health checkups."
+    level: easy
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-010
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 '보험료 산정 기준' 안내 페이지를 찾아 직장가입자와 지역가입자의 보험료 계산 방식 차이를 확인해줘."
+    task_en: "Find the 'premium calculation criteria' guide page on the NHIS website and check the difference in premium calculation between workplace and regional subscribers."
+    level: hard
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-011
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지 고객센터에서 '피부양자 등록' 관련 FAQ를 찾아 등록 조건과 필요 서류를 확인해줘."
+    task_en: "Find FAQ related to 'dependent registration' in the customer center of the NHIS website and check the registration conditions and required documents."
+    level: medium
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-012
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 '노인장기요양보험' 탭으로 이동해서 등급 판정 절차와 급여 종류를 확인해줘."
+    task_en: "Go to the 'Long-term Care Insurance for the Elderly' tab on the NHIS website and check the grade determination procedure and benefit types."
+    level: hard
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-013
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 홈페이지에서 의료비 환급 신청(본인부담상한제) 안내 페이지를 찾아 신청 방법과 환급 기준을 확인해줘."
+    task_en: "Find the guide page for medical expense refund application (out-of-pocket maximum system) on the NHIS website and check the application method and refund criteria."
+    level: hard
+    url: "https://www.nhis.or.kr"
+
+  - task_id: kr-nhis-014
+    website: nhis.or.kr
+    domain: government
+    task: "건강보험공단 사이트에서 '만성질환 관리' 서비스 페이지를 찾아 고혈압·당뇨 대상자 등록 절차를 확인해줘."
+    task_en: "Find the 'Chronic Disease Management' service page on the NHIS website and check the registration procedure for hypertension and diabetes subjects."
+    level: medium
+    url: "https://www.nhis.or.kr"

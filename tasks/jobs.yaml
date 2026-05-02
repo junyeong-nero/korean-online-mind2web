@@ -1,0 +1,400 @@
+tasks:
+  - task_id: kr-jobkorea-001
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '백엔드 개발자' 키워드로 채용 공고를 검색해줘."
+    task_en: "Search for job postings with the keyword 'backend developer' on Job Korea."
+    level: easy
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-002
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '마케팅' 직무를 검색하고 경력 3년 이상 필터를 적용한 뒤 연봉 4000만원 이상 조건을 추가해줘."
+    task_en: "Search for 'marketing' jobs on Job Korea, apply a filter for 3+ years of experience, and add a condition for a salary of 40 million KRW or more."
+    level: hard
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-003
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '삼성전자' 채용 공고를 검색하고 지원 마감 임박 순으로 정렬해줘."
+    task_en: "Search for 'Samsung Electronics' job postings on Job Korea and sort by application deadline approaching."
+    level: medium
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-004
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '신입' 채용 공고를 검색하고 IT/개발 직군 필터를 적용한 뒤 최신 등록 순으로 정렬해줘."
+    task_en: "Search for 'entry-level' job postings on Job Korea, apply an IT/Development job category filter, and sort by most recently posted."
+    level: medium
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-005
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '데이터 분석가' 직무를 검색하고 스타트업 규모 필터를 적용한 뒤 재택근무 가능 조건을 추가해줘."
+    task_en: "Search for 'data analyst' positions on Job Korea, apply a startup size filter, and add a remote work condition."
+    level: hard
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-006
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 'UX 디자이너' 공고를 검색하고 서울 지역 필터와 경력 2~5년 필터를 동시에 적용해줘."
+    task_en: "Search for 'UX designer' postings on Job Korea and simultaneously apply filters for the Seoul area and 2–5 years of experience."
+    level: hard
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-007
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '회계' 직무 공고를 검색해서 금융업종 필터를 적용하고 연봉 협의 가능 공고만 확인해줘."
+    task_en: "Search for 'accounting' job postings on Job Korea, apply a finance industry filter, and view only postings with negotiable salary."
+    level: hard
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-008
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '간호사' 채용 공고를 검색해서 서울 소재 대형병원 필터를 적용하고 첫 번째 공고 상세 정보를 확인해줘."
+    task_en: "Search for 'nurse' job postings on Job Korea, apply a filter for large hospitals in Seoul, and check the detail of the first posting."
+    level: medium
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-009
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '영어 능통' 조건의 해외 영업직 공고를 검색하고 가장 최근에 올라온 공고 3개를 확인해줘."
+    task_en: "Search for overseas sales job postings requiring 'English proficiency' on Job Korea and check the 3 most recently posted listings."
+    level: medium
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-010
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '네이버' 기업 정보 페이지를 찾아서 현재 채용 중인 직무 목록과 복지 혜택을 확인해줘."
+    task_en: "Find the 'Naver' company information page on Job Korea and check the list of currently recruiting positions and welfare benefits."
+    level: medium
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-011
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '공기업' 채용 카테고리로 이동해서 이번 달 마감 예정인 공고를 마감임박 순으로 정렬해줘."
+    task_en: "Go to the 'public enterprise' hiring category on Job Korea and sort postings closing this month by deadline approaching."
+    level: medium
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-012
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '인공지능' 또는 'AI' 관련 직무 공고를 검색하고 연봉 6000만원 이상 필터를 적용해서 목록을 확인해줘."
+    task_en: "Search for job postings related to 'artificial intelligence' or 'AI' on Job Korea, apply a salary filter of 60 million KRW or more, and check the list."
+    level: hard
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-013
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '프리랜서' 탭으로 이동해서 '번역' 카테고리의 최근 등록된 프리랜서 공고를 확인해줘."
+    task_en: "Go to the 'Freelancer' tab on Job Korea and check recently posted freelancer listings in the 'Translation' category."
+    level: easy
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-saramin-001
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '프론트엔드 개발자' 채용 공고를 검색하고 신입 가능 필터를 적용해줘."
+    task_en: "Search for 'frontend developer' job postings on Saramin and apply the entry-level eligible filter."
+    level: easy
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-002
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '콘텐츠 마케터' 직무를 검색하고 재택근무 가능 필터와 경력 1~3년 필터를 적용해줘."
+    task_en: "Search for 'content marketer' positions on Saramin and apply filters for remote work availability and 1–3 years of experience."
+    level: hard
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-003
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '카카오' 기업 채용 페이지를 찾아서 현재 모집 중인 직무 목록을 확인해줘."
+    task_en: "Find the 'Kakao' company hiring page on Saramin and check the list of currently recruiting positions."
+    level: easy
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-004
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '게임 기획자' 직무를 검색하고 경력 무관 공고를 찾아서 연봉 정보가 있는 공고만 필터링해줘."
+    task_en: "Search for 'game planner' positions on Saramin, find postings with no experience requirement, and filter for postings with salary information."
+    level: hard
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-005
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '인사/HR' 직무 채용 공고를 검색하고 대기업 규모 필터를 적용한 뒤 가장 최근 공고를 확인해줘."
+    task_en: "Search for 'HR/Human Resources' job postings on Saramin, apply a large corporation size filter, and check the most recent posting."
+    level: medium
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-006
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '연구원' 직무를 검색하고 이공계 분야 필터와 박사 학위 우대 조건을 적용해서 첫 번째 공고 상세 페이지를 열어줘."
+    task_en: "Search for 'researcher' positions on Saramin, apply a STEM field filter and doctoral degree preferred condition, and open the detail page of the first posting."
+    level: hard
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-007
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '경리/회계' 채용 공고를 검색하고 경기도 지역 필터를 적용한 뒤 연봉 3500만원 이상 조건을 추가해줘."
+    task_en: "Search for 'bookkeeping/accounting' job postings on Saramin, apply a Gyeonggi-do area filter, and add a condition for a salary of 35 million KRW or more."
+    level: hard
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-008
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '해외취업' 탭으로 이동해서 일본 취업 공고 목록을 확인하고 첫 번째 공고의 지원 자격을 확인해줘."
+    task_en: "Go to the 'Overseas Employment' tab on Saramin, check the list of Japan job postings, and verify the eligibility requirements of the first posting."
+    level: medium
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-009
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '물류/유통' 업종을 선택하고 물류센터 운영 관련 공고를 검색해서 인천 지역 필터를 적용해줘."
+    task_en: "Select the 'Logistics/Distribution' industry on Saramin, search for job postings related to logistics center operations, and apply an Incheon area filter."
+    level: medium
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-010
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '경력직 우대' 공고 중 식품/외식업종 채용을 검색하고 마감일 기준 오름차순 정렬해줘."
+    task_en: "Search for 'experienced preferred' postings in the food/restaurant industry on Saramin and sort by application deadline in ascending order."
+    level: medium
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-wanted-001
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '풀스택 개발자' 직군을 검색하고 스타트업 카테고리 필터를 적용해줘."
+    task_en: "Search for 'full-stack developer' positions on Wanted and apply the startup category filter."
+    level: easy
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-002
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '프로덕트 매니저(PM)' 직무를 검색하고 연봉 6000만원 이상 및 스톡옵션 제공 필터를 적용해줘."
+    task_en: "Search for 'Product Manager (PM)' positions on Wanted and apply filters for a salary of 60 million KRW or more and stock option provision."
+    level: hard
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-003
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '클라우드 엔지니어' 직무를 검색하고 AWS 관련 스킬 조건이 있는 공고를 찾아서 첫 번째 공고 상세 페이지를 확인해줘."
+    task_en: "Search for 'cloud engineer' positions on Wanted, find postings with AWS-related skill requirements, and check the detail page of the first posting."
+    level: medium
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-004
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '콘텐츠 크리에이터' 직무를 검색하고 재택/원격 근무 가능 필터를 적용해서 가장 많이 지원한 공고를 찾아줘."
+    task_en: "Search for 'content creator' positions on Wanted, apply the remote work filter, and find the posting with the most applicants."
+    level: hard
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-005
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '인공지능/머신러닝' 탭으로 이동해서 신입 가능 공고를 찾아 지원 혜택(추천 보너스 등)을 확인해줘."
+    task_en: "Go to the 'AI/Machine Learning' tab on Wanted, find entry-level eligible postings, and check the application benefits (referral bonus, etc.)."
+    level: medium
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-006
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '스타트업' 카테고리에서 시리즈B 이상 투자 유치 기업의 채용 공고를 찾아보고 첫 번째 기업의 채용 리스트를 확인해줘."
+    task_en: "Browse job postings in the 'Startup' category on Wanted for companies that have received Series B or above investment, and check the hiring list of the first company."
+    level: hard
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-007
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '보안 엔지니어' 직무를 검색해서 정보보호 자격증 우대 조건이 있는 공고를 찾아 지원 방법을 확인해줘."
+    task_en: "Search for 'security engineer' positions on Wanted, find postings that prefer candidates with information security certifications, and check the application method."
+    level: hard
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-008
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '글로벌' 채용 탭으로 이동해서 해외 근무 가능 마케팅 직무 공고를 찾아줘."
+    task_en: "Go to the 'Global' hiring tab on Wanted and find marketing job postings that allow overseas work."
+    level: medium
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-009
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '디자이너' 직군에서 브랜드 디자인 전문 공고를 검색하고 포트폴리오 필수 조건이 있는 공고의 상세 정보를 확인해줘."
+    task_en: "Search for brand design specialist postings in the 'Designer' category on Wanted and check the detail of a posting that requires a portfolio."
+    level: medium
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-010
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '컨설턴트' 직무를 검색하고 대기업 컨설팅 회사 카테고리를 선택해서 경력 5년 이상 공고를 찾아줘."
+    task_en: "Search for 'consultant' positions on Wanted, select the large consulting firm category, and find postings requiring 5 or more years of experience."
+    level: hard
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-jobkorea-014
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '공기업·공공기관' 카테고리로 이동해서 이번 달 채용 중인 기관 목록을 확인해줘."
+    task_en: "Go to the 'Public enterprises & institutions' category on Jobkorea and check the list of institutions currently hiring this month."
+    level: easy
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-015
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '마케터' 직무로 검색하고 서울 지역, 경력 3년 이상, 연봉 4000만원 이상 조건을 모두 적용한 공고를 찾아줘."
+    task_en: "Search for 'marketer' positions on Jobkorea and apply all conditions: Seoul area, 3+ years experience, and salary 40M KRW or above."
+    level: hard
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-016
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '인공지능·머신러닝' 직무 카테고리를 선택하고 스타트업 기업규모 필터를 적용해서 채용공고를 확인해줘."
+    task_en: "Select the 'AI & Machine Learning' job category on Jobkorea, apply the startup company size filter, and check the job postings."
+    level: medium
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-jobkorea-017
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 특정 기업 '카카오'를 검색하고 현재 채용 중인 직무 목록과 각 공고의 마감일을 확인해줘."
+    task_en: "Search for the company 'Kakao' on Jobkorea and check the list of currently open positions and their closing dates."
+    level: medium
+    url: "https://www.jobkorea.co.kr"
+
+  - task_id: kr-saramin-014
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '주 4일제' 근무 조건 필터를 적용하고 IT 개발 직군에서 해당 조건의 공고를 모두 찾아줘."
+    task_en: "Apply the '4-day work week' condition filter on Saramin and find all postings in the IT development field with that condition."
+    level: medium
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-015
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '중소기업' 규모 필터와 '재택근무 가능' 조건을 함께 적용하고 회계·세무 직무 공고를 확인해줘."
+    task_en: "Apply both 'SME' size filter and 'remote work available' condition on Saramin and check accounting/tax job postings."
+    level: hard
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-011
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '인턴' 채용 탭으로 이동해서 대졸 신입 대상 IT 직군 인턴십 공고를 찾아줘."
+    task_en: "Go to the 'Intern' hiring tab on Saramin and find IT internship postings for recent college graduates."
+    level: easy
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-012
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 '외국계기업' 필터를 선택하고 영어 능통자 우대 조건의 마케팅 직무 공고를 찾아줘."
+    task_en: "Select the 'Foreign company' filter on Saramin and find marketing job postings that prefer English proficiency."
+    level: medium
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-saramin-013
+    website: saramin.co.kr
+    domain: jobs
+    task: "사람인에서 연봉 정보 공개 필터를 적용하고 연봉 6000만원 이상 데이터 분석가 공고를 찾아줘."
+    task_en: "Apply the salary disclosure filter on Saramin and find data analyst postings with a salary of 60M KRW or above."
+    level: hard
+    url: "https://www.saramin.co.kr"
+
+  - task_id: kr-wanted-011
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '사이닝보너스 제공' 조건 필터를 적용하고 시니어 엔지니어 대상 포지션을 찾아줘."
+    task_en: "Apply the 'signing bonus offered' condition filter on Wanted and find positions targeting senior engineers."
+    level: medium
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-012
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '프리랜서' 고용 형태 필터를 적용하고 UX 라이터 또는 콘텐츠 기획자 포지션을 찾아줘."
+    task_en: "Apply the 'freelancer' employment type filter on Wanted and find UX writer or content planner positions."
+    level: medium
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-013
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '성장 가능성' 태그로 필터링해서 시리즈 A 이하 초기 스타트업의 개발 팀장 포지션을 확인해줘."
+    task_en: "Filter by 'growth potential' tag on Wanted and check tech lead positions at early-stage startups below Series A."
+    level: hard
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-014
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 특정 기업 '토스'의 채용 페이지로 이동해서 현재 공개 중인 모든 포지션과 팀별 인원 현황을 확인해줘."
+    task_en: "Go to the company page for 'Toss' on Wanted and check all currently open positions and team headcounts."
+    level: medium
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-015
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '주니어' 연차 필터를 선택하고 AI·데이터 직군에서 연봉 협의 가능한 포지션만 필터링해줘."
+    task_en: "Select the 'junior' experience filter on Wanted and filter for positions in the AI & Data field with negotiable salary."
+    level: medium
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-016
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '합격 자소서' 서비스 탭으로 이동해서 네이버, 카카오, 라인 중 한 곳의 합격 자소서 예시를 찾아줘."
+    task_en: "Go to the 'Successful Cover Letters' service tab on Wanted and find a sample accepted cover letter from Naver, Kakao, or Line."
+    level: hard
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-wanted-017
+    website: wanted.co.kr
+    domain: jobs
+    task: "원티드에서 '이벤트' 탭으로 이동해서 현재 진행 중인 채용 설명회나 온라인 밋업 일정을 확인해줘."
+    task_en: "Go to the 'Events' tab on Wanted and check the schedule of currently ongoing recruiting sessions or online meetups."
+    level: easy
+    url: "https://www.wanted.co.kr"
+
+  - task_id: kr-jobkorea-018
+    website: jobkorea.co.kr
+    domain: jobs
+    task: "잡코리아에서 '외국어 능통자' 우대 필터를 선택하고 일본어 가능자를 원하는 무역·유통 직무 공고를 찾아줘."
+    task_en: "Select the 'foreign language proficiency' preference filter on Jobkorea and find trade/distribution job postings looking for Japanese speakers."
+    level: medium
+    url: "https://www.jobkorea.co.kr"

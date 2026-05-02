@@ -1,0 +1,21 @@
+[project]
+name = "korean-online-mind2web"
+version = "0.1.0"
+description = "Human-in-the-loop web action trace collection pipeline for Korean websites"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+  "playwright>=1.44",
+  "pydantic>=2.0",
+  "pyyaml>=6.0",
+  "pillow>=10.0",
+  "datasets>=2.19",
+  "huggingface-hub>=0.23",
+]
+
+[project.scripts]
+collect = "scripts.collect:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

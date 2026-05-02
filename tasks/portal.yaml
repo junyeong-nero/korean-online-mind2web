@@ -1,0 +1,400 @@
+tasks:
+  - task_id: kr-naver-001
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '인공지능' 키워드로 뉴스를 검색하고 최신순으로 정렬해서 오늘 올라온 기사를 확인해줘."
+    task_en: "Search for news with the keyword 'artificial intelligence' on Naver, sort by latest, and check articles posted today."
+    level: easy
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-002
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '서울 날씨'를 검색해서 오늘 시간대별 날씨와 미세먼지 수치를 확인해줘."
+    task_en: "Search for 'Seoul weather' on Naver and check the hourly weather forecast and fine dust levels for today."
+    level: easy
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-003
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '인셉션' 영화를 검색해서 줄거리, 감독, 주연 배우 정보와 현재 상영 여부를 확인해줘."
+    task_en: "Search for the movie 'Inception' on Naver and check the plot, director, lead actors, and whether it is currently showing."
+    level: medium
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-004
+    website: naver.com
+    domain: portal
+    task: "네이버 사전에서 '유비쿼터스' 단어를 검색해서 정의와 예문을 확인해줘."
+    task_en: "Search for the word 'ubiquitous' in the Naver dictionary and check the definition and example sentences."
+    level: easy
+    url: "https://dict.naver.com"
+
+  - task_id: kr-naver-005
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '강아지' 키워드로 이미지를 검색하고 '고화질' 필터를 적용해서 결과를 확인해줘."
+    task_en: "Search for images with the keyword 'puppy' on Naver and apply the 'high quality' filter to check the results."
+    level: easy
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-006
+    website: naver.com
+    domain: portal
+    task: "네이버 지식인에서 '파이썬 리스트 슬라이싱' 질문을 검색하고 채택된 답변이 있는 첫 번째 질문을 클릭해서 답변을 확인해줘."
+    task_en: "Search for 'Python list slicing' in Naver Knowledge iN and click the first question with an accepted answer to check the response."
+    level: medium
+    url: "https://kin.naver.com"
+
+  - task_id: kr-naver-007
+    website: naver.com
+    domain: portal
+    task: "네이버 블로그에서 '제주도 여행 코스' 키워드로 검색하고 최신순으로 정렬해서 이번 달 작성된 블로그 포스팅을 확인해줘."
+    task_en: "Search for 'Jeju Island travel itinerary' in Naver Blog, sort by latest, and check blog posts written this month."
+    level: medium
+    url: "https://blog.naver.com"
+
+  - task_id: kr-naver-008
+    website: naver.com
+    domain: portal
+    task: "네이버 카페에서 '강아지 훈련' 주제 카페를 검색해서 가입자 수 상위 카페를 찾고 최근 인기 게시물을 확인해줘."
+    task_en: "Search for cafes on the topic of 'dog training' in Naver Cafe, find the cafe with the most members, and check recent popular posts."
+    level: hard
+    url: "https://cafe.naver.com"
+
+  - task_id: kr-naver-009
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '경복궁' 영어 단어를 검색하고 영영 사전 정의와 발음 기호를 확인해줘."
+    task_en: "Search for the English word 'Gyeongbokgung' on Naver and check the English dictionary definition and pronunciation."
+    level: easy
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-010
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '반도체'로 뉴스를 검색하고 언론사 필터에서 '조선일보'를 선택한 뒤 최신 기사를 확인해줘."
+    task_en: "Search for 'semiconductor' news on Naver, select 'Chosun Ilbo' in the press filter, and check the latest article."
+    level: medium
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-011
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '2024 파리 올림픽 한국 금메달' 이벤트를 검색해서 관련 뉴스 탭과 동영상 탭을 각각 확인해줘."
+    task_en: "Search for '2024 Paris Olympics Korea gold medal' on Naver and check both the related news tab and video tab."
+    level: medium
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-012
+    website: naver.com
+    domain: portal
+    task: "네이버 실시간 검색어 트렌드 페이지로 이동해서 현재 급상승 중인 검색어 TOP 10을 확인해줘."
+    task_en: "Go to the Naver real-time search trend page and check the current top 10 rapidly rising search keywords."
+    level: easy
+    url: "https://datalab.naver.com/keyword/realtimeList.naver"
+
+  - task_id: kr-naver-013
+    website: naver.com
+    domain: portal
+    task: "네이버 데이터랩에서 '아이스크림' 키워드의 최근 1년 검색량 트렌드를 조회하고 검색이 가장 많은 시기를 확인해줘."
+    task_en: "Check the search volume trend for the keyword 'ice cream' over the past year on Naver DataLab and identify the period with the most searches."
+    level: hard
+    url: "https://datalab.naver.com"
+
+  - task_id: kr-naver-014
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '파이썬 독학' 블로그 글을 검색하고 공감 수 많은 순으로 정렬해서 첫 번째 글을 확인해줘."
+    task_en: "Search for 'self-study Python' blog posts on Naver, sort by most likes, and check the first post."
+    level: medium
+    url: "https://blog.naver.com"
+
+  - task_id: kr-naver-015
+    website: naver.com
+    domain: portal
+    task: "네이버 영화에서 현재 상영 중인 영화 목록을 확인하고 예매율 1위 영화의 줄거리와 관람 등급을 확인해줘."
+    task_en: "Check the list of currently showing movies on Naver Movies and verify the synopsis and viewing rating of the number 1 movie by reservation rate."
+    level: medium
+    url: "https://movie.naver.com"
+
+  - task_id: kr-naver-016
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '탄소중립' 키워드로 뉴스를 검색하고 언론사 필터에서 경제지만 선택한 뒤 최신 기사 3개를 확인해줘."
+    task_en: "Search for 'carbon neutrality' news on Naver, select only financial/business newspapers in the press filter, and check the 3 most recent articles."
+    level: hard
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-017
+    website: naver.com
+    domain: portal
+    task: "네이버 스포츠에서 KBO 리그 오늘 경기 결과를 확인하고 홈런 순위 탭으로 이동해서 1위 선수 정보를 확인해줘."
+    task_en: "Check today's KBO League game results on Naver Sports and go to the home run rankings tab to check the information of the number 1 player."
+    level: hard
+    url: "https://sports.naver.com"
+
+  - task_id: kr-naver-018
+    website: naver.com
+    domain: portal
+    task: "네이버 지식인에서 '공인중개사 시험 준비' 관련 질문을 검색하고 최신 질문 중 답변이 달린 질문을 클릭해줘."
+    task_en: "Search for questions related to 'preparing for the real estate agent exam' in Naver Knowledge iN and click a recent question that has received answers."
+    level: medium
+    url: "https://kin.naver.com"
+
+  - task_id: kr-naver-019
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '오늘의 운세'를 검색해서 양자리 운세 내용을 확인해줘."
+    task_en: "Search for 'today's horoscope' on Naver and check the Aries horoscope content."
+    level: easy
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-020
+    website: naver.com
+    domain: portal
+    task: "네이버 쇼핑 트렌드 페이지로 이동해서 이번 주 인기 검색어 TOP 10과 전주 대비 상승한 키워드를 확인해줘."
+    task_en: "Go to the Naver Shopping Trend page and check this week's top 10 popular keywords and the keywords that rose compared to the previous week."
+    level: hard
+    url: "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+
+  - task_id: kr-daum-001
+    website: daum.net
+    domain: portal
+    task: "다음에서 '기후변화' 키워드로 뉴스를 검색하고 최신순으로 정렬해서 오늘 기사를 확인해줘."
+    task_en: "Search for news with the keyword 'climate change' on Daum, sort by latest, and check today's articles."
+    level: easy
+    url: "https://www.daum.net"
+
+  - task_id: kr-daum-002
+    website: daum.net
+    domain: portal
+    task: "다음에서 '부산 날씨'를 검색해서 내일 날씨와 강수 확률을 확인해줘."
+    task_en: "Search for 'Busan weather' on Daum and check tomorrow's weather and precipitation probability."
+    level: easy
+    url: "https://www.daum.net"
+
+  - task_id: kr-daum-003
+    website: daum.net
+    domain: portal
+    task: "다음 영화 섹션에서 현재 박스오피스 순위를 확인하고 1위 영화의 상세 정보 페이지로 이동해서 관람객 평점을 확인해줘."
+    task_en: "Check the current box office rankings in the Daum Movies section, go to the detail page of the number 1 movie, and check the audience rating."
+    level: medium
+    url: "https://movie.daum.net"
+
+  - task_id: kr-daum-004
+    website: daum.net
+    domain: portal
+    task: "다음 카카오 뉴스에서 '주식시장' 관련 기사를 검색하고 언론사 필터에서 한국경제를 선택한 뒤 최신 기사를 확인해줘."
+    task_en: "Search for 'stock market' articles on Daum Kakao News, select Korea Economic Daily in the press filter, and check the latest article."
+    level: medium
+    url: "https://news.daum.net"
+
+  - task_id: kr-daum-005
+    website: daum.net
+    domain: portal
+    task: "다음에서 '제주도 맛집'으로 블로그를 검색하고 공감 순으로 정렬해서 상위 3개 포스팅을 확인해줘."
+    task_en: "Search for 'Jeju Island restaurants' in blogs on Daum, sort by likes, and check the top 3 posts."
+    level: medium
+    url: "https://www.daum.net"
+
+  - task_id: kr-daum-006
+    website: daum.net
+    domain: portal
+    task: "다음 사전에서 영어 단어 'serendipity'를 검색해서 한국어 정의와 예문을 확인해줘."
+    task_en: "Search for the English word 'serendipity' in the Daum dictionary and check the Korean definition and example sentences."
+    level: easy
+    url: "https://dic.daum.net"
+
+  - task_id: kr-daum-007
+    website: daum.net
+    domain: portal
+    task: "다음 스포츠 섹션에서 프로야구 KBO 오늘 경기 일정과 현재 팀 순위를 확인해줘."
+    task_en: "Check today's KBO professional baseball game schedule and current team standings in the Daum Sports section."
+    level: easy
+    url: "https://sports.daum.net"
+
+  - task_id: kr-daum-008
+    website: daum.net
+    domain: portal
+    task: "다음에서 '이차전지' 키워드로 뉴스를 검색하고 관련 기업 섹션을 클릭해서 관련 주요 기업 목록을 확인해줘."
+    task_en: "Search for 'secondary battery' news on Daum and click the related companies section to check the list of major related companies."
+    level: hard
+    url: "https://www.daum.net"
+
+  - task_id: kr-daum-009
+    website: daum.net
+    domain: portal
+    task: "다음 TV팟에서 '먹방' 카테고리를 선택하고 조회수 높은 순으로 정렬해서 상위 동영상을 확인해줘."
+    task_en: "Select the 'mukbang' category in Daum TVPot, sort by most views, and check the top videos."
+    level: medium
+    url: "https://www.daum.net"
+
+  - task_id: kr-daum-010
+    website: daum.net
+    domain: portal
+    task: "다음에서 '환율 달러' 를 검색해서 오늘 달러/원 환율과 일주일 전 대비 변동폭을 확인해줘."
+    task_en: "Search for 'exchange rate dollar' on Daum and check today's USD/KRW rate and the change compared to one week ago."
+    level: easy
+    url: "https://www.daum.net"
+
+  - task_id: kr-daum-011
+    website: daum.net
+    domain: portal
+    task: "다음 뉴스에서 '경제' 섹션으로 이동해서 오피니언/칼럼 탭을 클릭한 뒤 오늘 등록된 칼럼 제목을 확인해줘."
+    task_en: "Go to the 'Economy' section in Daum News, click the Opinion/Column tab, and check the titles of columns posted today."
+    level: medium
+    url: "https://news.daum.net"
+
+  - task_id: kr-daum-012
+    website: daum.net
+    domain: portal
+    task: "다음에서 '전기차 장점 단점'으로 블로그와 카페 글을 검색하고 전문성 있는 글만 필터링해서 최신 글을 확인해줘."
+    task_en: "Search for 'electric vehicle pros and cons' in blogs and cafes on Daum, filter for expert-level posts, and check the latest article."
+    level: hard
+    url: "https://www.daum.net"
+
+  - task_id: kr-daum-013
+    website: daum.net
+    domain: portal
+    task: "다음 지도에서 '명동' 지역을 검색하고 현재 혼잡도 정보와 주변 명소 목록을 확인해줘."
+    task_en: "Search for the 'Myeongdong' area on Daum Maps and check the current congestion information and list of nearby attractions."
+    level: medium
+    url: "https://map.kakao.com"
+
+  - task_id: kr-naver-023
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '환율 계산기'를 검색하고 오늘 기준 미국 달러 100달러를 한국 원화로 변환한 금액을 확인해줘."
+    task_en: "Search for 'currency calculator' on Naver and check today's value of 100 US dollars converted to Korean won."
+    level: easy
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-024
+    website: naver.com
+    domain: portal
+    task: "네이버 지식백과에서 '광합성' 항목을 검색하고 두산백과 설명을 확인한 뒤 관련 항목 링크를 클릭해줘."
+    task_en: "Search for 'photosynthesis' in Naver Encyclopedia, check the Doosan Encyclopedia entry, and click a related topic link."
+    level: medium
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-025
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '오늘 영화 상영 시간표'를 검색하고 CGV 강남점 기준으로 현재 상영 중인 영화 목록과 잔여 좌석을 확인해줘."
+    task_en: "Search for 'today's movie showtimes' on Naver and check the list of currently showing movies and remaining seats at CGV Gangnam."
+    level: medium
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-026
+    website: naver.com
+    domain: portal
+    task: "네이버 카페에서 '중고카메라' 키워드로 검색하고 최신 게시글 중 캐논 DSLR 판매글을 찾아줘."
+    task_en: "Search for 'used camera' on Naver Cafe and find a Canon DSLR sale post in the latest results."
+    level: medium
+    url: "https://cafe.naver.com"
+
+  - task_id: kr-naver-027
+    website: naver.com
+    domain: portal
+    task: "네이버 블로그에서 '제주도 3박4일 여행 코스'를 검색하고 최신순으로 정렬해서 조회수가 높은 포스팅을 확인해줘."
+    task_en: "Search for 'Jeju Island 3-night 4-day travel course' on Naver Blog, sort by newest, and check the most-viewed post."
+    level: easy
+    url: "https://blog.naver.com"
+
+  - task_id: kr-naver-028
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '파이썬 기초 문법'을 검색하고 지식인 탭에서 초보자가 질문한 최근 글과 채택된 답변을 확인해줘."
+    task_en: "Search for 'Python basic syntax' on Naver, go to the Q&A tab, and check a recent beginner question and its accepted answer."
+    level: medium
+    url: "https://www.naver.com"
+
+  - task_id: kr-naver-029
+    website: naver.com
+    domain: portal
+    task: "네이버 뉴스에서 'IT·과학' 섹션으로 이동하여 오늘 가장 많이 읽힌 기사 상위 5개 제목을 확인해줘."
+    task_en: "Go to the 'IT & Science' section in Naver News and check the top 5 most-read article titles today."
+    level: easy
+    url: "https://news.naver.com"
+
+  - task_id: kr-naver-021
+    website: naver.com
+    domain: portal
+    task: "네이버 사전에서 '黎明'(여명) 한자를 검색하고 뜻, 음, 유의어, 예문을 모두 확인해줘."
+    task_en: "Search for the Chinese character '黎明' (yeomyeong) in Naver Dictionary and check the meaning, pronunciation, synonyms, and example sentences."
+    level: medium
+    url: "https://dict.naver.com"
+
+  - task_id: kr-naver-022
+    website: naver.com
+    domain: portal
+    task: "네이버에서 '로또 번호 생성기'를 검색하고 자동 번호 6개를 생성한 뒤 이번 주 당첨 번호와 비교해줘."
+    task_en: "Search for 'lotto number generator' on Naver, generate 6 automatic numbers, and compare them with this week's winning numbers."
+    level: hard
+    url: "https://www.naver.com"
+
+  - task_id: kr-daum-014
+    website: daum.net
+    domain: portal
+    task: "다음에서 '주식 시세'를 검색하고 삼성전자 현재 주가와 52주 최고·최저가를 확인해줘."
+    task_en: "Search for 'stock price' on Daum and check the current price of Samsung Electronics and its 52-week high and low."
+    level: easy
+    url: "https://www.daum.net"
+
+  - task_id: kr-daum-015
+    website: daum.net
+    domain: portal
+    task: "다음 TV 편성표에서 오늘 저녁 8시 MBC와 KBS2 프로그램을 검색해서 무엇이 방영되는지 확인해줘."
+    task_en: "Check the Daum TV schedule and find what programs are airing at 8 PM today on MBC and KBS2."
+    level: easy
+    url: "https://tv.daum.net"
+
+  - task_id: kr-daum-016
+    website: daum.net
+    domain: portal
+    task: "다음에서 '영어 한국어 번역기'를 찾아 'Artificial intelligence is transforming the world' 문장을 한국어로 번역해줘."
+    task_en: "Find the 'English to Korean translator' on Daum and translate the sentence 'Artificial intelligence is transforming the world' into Korean."
+    level: easy
+    url: "https://www.daum.net"
+
+  - task_id: kr-daum-017
+    website: daum.net
+    domain: portal
+    task: "다음 카페에서 '맛집' 키워드로 검색해서 서울 음식점 후기 게시글이 많은 상위 3개 카페를 찾아줘."
+    task_en: "Search for 'restaurant' keyword on Daum Cafe and find the top 3 cafes with the most Seoul restaurant review posts."
+    level: medium
+    url: "https://cafe.daum.net"
+
+  - task_id: kr-daum-018
+    website: daum.net
+    domain: portal
+    task: "다음 웹툰 페이지로 이동해서 현재 연재 중인 인기 웹툰 상위 10개 목록을 확인하고 1위 작품의 최신화를 클릭해줘."
+    task_en: "Go to the Daum Webtoon page, check the top 10 popular ongoing webtoons, and click the latest episode of the #1 work."
+    level: medium
+    url: "https://webtoon.daum.net"
+
+  - task_id: kr-daum-019
+    website: daum.net
+    domain: portal
+    task: "다음에서 '오늘의 운세'를 검색하고 양자리 오늘 운세와 이번 주 전체 운세를 확인해줘."
+    task_en: "Search for 'today's horoscope' on Daum and check the daily and weekly horoscope for Aries."
+    level: easy
+    url: "https://www.daum.net"
+
+  - task_id: kr-daum-020
+    website: daum.net
+    domain: portal
+    task: "다음 뉴스에서 '스포츠' 섹션으로 이동해서 오늘 KBO 리그 경기 결과를 확인하고 홈런 친 선수 정보를 찾아줘."
+    task_en: "Go to the 'Sports' section in Daum News, check today's KBO League game results, and find information about the player who hit a home run."
+    level: medium
+    url: "https://sports.daum.net"
+
+  - task_id: kr-daum-021
+    website: daum.net
+    domain: portal
+    task: "다음에서 '로또 당첨 번호 조회'를 검색하고 최근 5회 당첨 번호와 1등 당첨자 수를 모두 확인해줘."
+    task_en: "Search for 'lotto winning number inquiry' on Daum and check the winning numbers and number of first-prize winners for the last 5 draws."
+    level: hard
+    url: "https://www.daum.net"
