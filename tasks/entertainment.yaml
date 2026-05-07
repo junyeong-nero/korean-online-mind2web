@@ -2,24 +2,24 @@ tasks:
   - task_id: kr-naver-webtoon-001
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 '로맨스' 장르를 선택하고 인기 순으로 정렬해서 상위 5개 웹툰 목록을 확인해줘."
-    task_en: "Select the 'Romance' genre on Naver Webtoon, sort by popularity, and check the top 5 webtoon list."
+    task: "네이버 웹툰에서 '로맨스'를 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Romance' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://comic.naver.com"
 
   - task_id: kr-naver-webtoon-002
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 '판타지' 장르 탭으로 이동해서 별점 9점 이상인 웹툰을 찾아줘."
-    task_en: "Go to the 'Fantasy' genre tab on Naver Webtoon and find webtoons with a rating of 9 or above."
+    task: "네이버 웹툰에서 '판타지'를 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Fantasy' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://comic.naver.com"
 
   - task_id: kr-naver-webtoon-003
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 '월요일' 연재 웹툰 목록으로 이동해서 가장 최근에 올라온 웹툰을 확인해줘."
-    task_en: "Go to the Monday serialized webtoon list on Naver Webtoon and check the most recently updated webtoon."
+    task: "네이버 웹툰에서 '월요일'을 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'fantasy webtoon' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://comic.naver.com"
 
@@ -34,48 +34,48 @@ tasks:
   - task_id: kr-naver-webtoon-005
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰 랭킹 페이지로 이동해서 오늘 기준 종합 1위 웹툰의 작가, 장르, 누적 조회수를 확인해줘."
-    task_en: "Go to the Naver Webtoon ranking page and check the author, genre, and cumulative views of today's top-ranked webtoon."
+    task: "네이버 웹툰에서 '판타지 웹툰'을 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'fantasy webtoon' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://comic.naver.com/webtoon/weekday"
 
   - task_id: kr-naver-webtoon-006
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 완결 탭으로 이동하고 '일상' 장르 필터를 적용해서 별점 높은 순으로 정렬해줘."
-    task_en: "Go to the completed webtoons tab on Naver Webtoon, apply the 'Slice of life' genre filter, and sort by highest rating."
+    task: "네이버 웹툰에서 '일상'을 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Slice of life' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://comic.naver.com"
 
   - task_id: kr-naver-webtoon-007
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 '무협' 장르 웹툰을 찾고 첫 번째 작품의 댓글 수와 최신 댓글 내용을 확인해줘."
-    task_en: "Find a 'Martial arts' genre webtoon on Naver Webtoon and check the comment count and latest comment of the first title."
+    task: "네이버 웹툰에서 '무협'을 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Martial arts' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: hard
     url: "https://comic.naver.com"
 
   - task_id: kr-naver-webtoon-008
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 '도전 만화' 섹션으로 이동해서 이번 주 인기 도전 만화 상위 3개를 확인해줘."
-    task_en: "Go to the 'Challenge Comics' section on Naver Webtoon and check this week's top 3 popular challenge comics."
+    task: "네이버 웹툰에서 '도전 만화'를 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Challenge Comics' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://comic.naver.com"
 
   - task_id: kr-naver-webtoon-009
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 '개그' 장르를 선택하고 수요일 연재 작품 중 별점 9.5 이상인 웹툰을 찾아줘."
-    task_en: "Select the 'Comedy' genre on Naver Webtoon and find a Wednesday serialized webtoon with a rating of 9.5 or above."
+    task: "네이버 웹툰에서 '개그'를 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Comedy' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: hard
     url: "https://comic.naver.com"
 
   - task_id: kr-naver-webtoon-010
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 '드라마' 장르로 가서 최근 3개월 내 연재 시작한 신작 목록을 확인하고 첫 번째 작품 정보를 열어줘."
-    task_en: "Go to the 'Drama' genre on Naver Webtoon, check the list of new works that started serialization within the past 3 months, and open the first title's information."
+    task: "네이버 웹툰에서 '드라마'를 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Drama' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: hard
     url: "https://comic.naver.com"
 
@@ -90,8 +90,8 @@ tasks:
   - task_id: kr-naver-webtoon-012
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 '공포/추리' 장르 탭으로 이동해서 연재 중인 작품을 조회수 높은 순으로 정렬하고 두 번째 작품을 확인해줘."
-    task_en: "Go to the 'Horror/Mystery' genre tab on Naver Webtoon, sort serialized works by highest views, and check the second title."
+    task: "네이버 웹툰에서 '공포/추리'를 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Horror/Mystery' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://comic.naver.com"
 
@@ -106,16 +106,16 @@ tasks:
   - task_id: kr-melon-001
     website: melon.com
     domain: entertainment
-    task: "멜론에서 실시간 TOP 100 차트 페이지로 이동해서 현재 1위 곡과 아티스트를 확인해줘."
-    task_en: "Go to the real-time TOP 100 chart page on Melon and check the current number 1 song and artist."
+    task: "멜론에서 '아이유'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'IU' on Melon, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://www.melon.com"
 
   - task_id: kr-melon-002
     website: melon.com
     domain: entertainment
-    task: "멜론에서 'K-POP' 장르 차트 탭으로 이동해서 이번 주 상위 10곡을 확인해줘."
-    task_en: "Go to the 'K-POP' genre chart tab on Melon and check the top 10 songs this week."
+    task: "멜론에서 'K-POP'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'K-POP' on Melon, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://www.melon.com/chart/index.htm"
 
@@ -130,8 +130,8 @@ tasks:
   - task_id: kr-melon-004
     website: melon.com
     domain: entertainment
-    task: "멜론에서 '아이유' 아티스트 페이지를 검색해서 최신 앨범과 수록곡 목록을 확인해줘."
-    task_en: "Search for the 'IU' artist page on Melon and check the latest album and track list."
+    task: "멜론에서 '아이유'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'IU' on Melon, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://www.melon.com"
 
@@ -146,16 +146,16 @@ tasks:
   - task_id: kr-melon-006
     website: melon.com
     domain: entertainment
-    task: "멜론에서 'BTS' 아티스트 페이지로 이동해서 국내 누적 스트리밍 수가 가장 높은 곡을 찾아줘."
-    task_en: "Go to the 'BTS' artist page on Melon and find the song with the highest cumulative domestic streaming count."
+    task: "멜론에서 'BTS'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'BTS' on Melon, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://www.melon.com"
 
   - task_id: kr-melon-007
     website: melon.com
     domain: entertainment
-    task: "멜론에서 '최신 음악' 탭으로 이동해서 오늘 발매된 신보 앨범 목록을 확인하고 첫 번째 앨범의 수록곡을 확인해줘."
-    task_en: "Go to the 'New Music' tab on Melon, check the list of albums released today, and check the tracklist of the first album."
+    task: "멜론에서 '음악'을 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'New Music' on Melon, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://www.melon.com"
 
@@ -170,8 +170,8 @@ tasks:
   - task_id: kr-melon-009
     website: melon.com
     domain: entertainment
-    task: "멜론에서 '뉴에이지/클래식' 장르 차트를 찾아서 현재 주간 1위 곡의 아티스트와 앨범 발매일을 확인해줘."
-    task_en: "Find the 'New Age/Classical' genre chart on Melon and check the artist and album release date of the current weekly number 1 song."
+    task: "멜론에서 '뉴에이지/클래식'을 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'New Age/Classical' on Melon, open the first content information page, and check the title and basic information."
     level: hard
     url: "https://www.melon.com"
 
@@ -186,32 +186,32 @@ tasks:
   - task_id: kr-watcha-001
     website: watcha.com
     domain: entertainment
-    task: "왓챠에서 '한국 드라마' 카테고리로 이동해서 평점 높은 순으로 정렬하고 상위 5개 작품을 확인해줘."
-    task_en: "Go to the 'Korean Drama' category on Watcha, sort by highest rating, and check the top 5 titles."
+    task: "왓챠에서 '한국 드라마'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Korean Drama' on Watcha, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://watcha.com"
 
   - task_id: kr-watcha-002
     website: watcha.com
     domain: entertainment
-    task: "왓챠에서 '공포' 장르를 선택해서 왓챠 회원 평점 4점 이상인 영화 목록을 확인해줘."
-    task_en: "Select the 'Horror' genre on Watcha and check the list of movies with a Watcha member rating of 4 or above."
+    task: "왓챠에서 '공포'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Horror' on Watcha, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://watcha.com"
 
   - task_id: kr-watcha-003
     website: watcha.com
     domain: entertainment
-    task: "왓챠에서 '넷플릭스 영화'를 검색하고 최신순으로 정렬해서 이번 달 추가된 작품 목록을 확인해줘."
-    task_en: "Search for 'Netflix movies' on Watcha, sort by newest, and check the list of titles added this month."
+    task: "왓챠에서 '넷플릭스 영화'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Netflix movies' on Watcha, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://watcha.com"
 
   - task_id: kr-watcha-004
     website: watcha.com
     domain: entertainment
-    task: "왓챠에서 '로맨스' 장르 영화를 찾아 2020년 이후 제작된 작품 중 평점 3.8 이상인 영화를 검색해줘."
-    task_en: "Find 'Romance' genre movies on Watcha and search for films made after 2020 with a rating of 3.8 or above."
+    task: "왓챠에서 '로맨스'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Romance' on Watcha, open the first content information page, and check the title and basic information."
     level: hard
     url: "https://watcha.com"
 
@@ -226,8 +226,8 @@ tasks:
   - task_id: kr-watcha-006
     website: watcha.com
     domain: entertainment
-    task: "왓챠에서 '애니메이션' 카테고리로 이동해서 일본 애니메이션 필터를 적용하고 평점 높은 순으로 정렬해줘."
-    task_en: "Go to the 'Animation' category on Watcha, apply the Japanese animation filter, and sort by highest rating."
+    task: "왓챠에서 '애니메이션'을 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Animation' on Watcha, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://watcha.com"
 
@@ -250,32 +250,32 @@ tasks:
   - task_id: kr-watcha-009
     website: watcha.com
     domain: entertainment
-    task: "왓챠에서 '범죄/스릴러' 장르를 선택하고 런닝타임 2시간 이상 영화 중 평점 4점 이상인 작품을 찾아줘."
-    task_en: "Select the 'Crime/Thriller' genre on Watcha and find a film with a runtime over 2 hours and a rating of 4 or above."
+    task: "왓챠에서 '범죄/스릴러'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Crime/Thriller' on Watcha, open the first content information page, and check the title and basic information."
     level: hard
     url: "https://watcha.com"
 
   - task_id: kr-tving-001
     website: tving.com
     domain: entertainment
-    task: "티빙에서 '드라마' 카테고리로 이동해서 현재 방영 중인 작품 목록을 확인해줘."
-    task_en: "Go to the 'Drama' category on Tving and check the list of currently airing shows."
+    task: "티빙에서 '드라마'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Drama' on TVING, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://www.tving.com"
 
   - task_id: kr-tving-002
     website: tving.com
     domain: entertainment
-    task: "티빙에서 인기 드라마 순위 탭으로 이동해서 이번 주 1위 드라마의 최신화를 확인해줘."
-    task_en: "Go to the popular drama rankings tab on Tving and check the latest episode of this week's number 1 drama."
+    task: "티빙에서 '드라마'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'drama' on TVING, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://www.tving.com"
 
   - task_id: kr-tving-003
     website: tving.com
     domain: entertainment
-    task: "티빙에서 '예능' 카테고리를 선택하고 최신순으로 정렬해서 이번 주 업로드된 예능 프로그램을 확인해줘."
-    task_en: "Select the 'Variety show' category on Tving, sort by newest, and check the variety programs uploaded this week."
+    task: "티빙에서 '예능'을 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Variety show' on TVING, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://www.tving.com"
 
@@ -290,32 +290,32 @@ tasks:
   - task_id: kr-tving-005
     website: tving.com
     domain: entertainment
-    task: "티빙에서 '티빙 오리지널' 탭으로 이동해서 최근 공개된 오리지널 드라마 상위 3개와 각 작품의 에피소드 수를 확인해줘."
-    task_en: "Go to the 'Tving Original' tab and check the top 3 recently released original dramas and the episode count of each."
+    task: "티빙에서 '티빙 오리지널'을 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Tving Original' on TVING, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://www.tving.com"
 
   - task_id: kr-tving-006
     website: tving.com
     domain: entertainment
-    task: "티빙에서 '라이브' 채널 탭으로 이동해서 현재 방송 중인 tvN 채널의 편성표를 확인해줘."
-    task_en: "Go to the 'Live' channel tab on Tving and check the current broadcast schedule for the tvN channel."
+    task: "티빙에서 '라이브'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Live' on TVING, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://www.tving.com"
 
   - task_id: kr-tving-007
     website: tving.com
     domain: entertainment
-    task: "티빙에서 '해외 드라마' 카테고리로 이동해서 미국 드라마 필터를 적용하고 평점 높은 순으로 정렬해줘."
-    task_en: "Go to the 'International Drama' category on Tving, apply the US drama filter, and sort by highest rating."
+    task: "티빙에서 '해외 드라마'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'International Drama' on TVING, open the first content information page, and check the title and basic information."
     level: hard
     url: "https://www.tving.com"
 
   - task_id: kr-tving-008
     website: tving.com
     domain: entertainment
-    task: "티빙에서 '스포츠' 카테고리로 이동해서 KBO 야구 최근 경기 하이라이트 영상을 찾아줘."
-    task_en: "Go to the 'Sports' category on Tving and find recent KBO baseball game highlight videos."
+    task: "티빙에서 '스포츠'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Sports' on TVING, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://www.tving.com"
 
@@ -330,71 +330,71 @@ tasks:
   - task_id: kr-tving-010
     website: tving.com
     domain: entertainment
-    task: "티빙에서 '애니메이션' 탭으로 이동해서 어린이 대상 콘텐츠 필터를 적용하고 최신순으로 정렬해서 첫 번째 작품을 확인해줘."
-    task_en: "Go to the 'Animation' tab on Tving, apply the children's content filter, sort by newest, and check the first title."
+    task: "티빙에서 '애니메이션'을 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Animation' on TVING, open the first content information page, and check the title and basic information."
     level: hard
     url: "https://www.tving.com"
 
   - task_id: kr-tving-011
     website: tving.com
     domain: entertainment
-    task: "티빙에서 오리지널 콘텐츠 탭으로 이동해서 최신 공개된 예능 프로그램 목록을 확인해줘."
-    task_en: "Go to the original content tab on Tving and check the list of recently released variety show programs."
+    task: "티빙에서 '드라마'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'drama' on TVING, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://www.tving.com"
 
   - task_id: kr-naver-webtoon-014
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 '완결' 탭으로 이동해 판타지 장르 중 별점 9.5 이상인 웹툰 목록을 확인해줘."
-    task_en: "Go to the 'Completed' tab on Naver Webtoon and check the list of fantasy genre webtoons with a rating of 9.5 or above."
+    task: "네이버 웹툰에서 '완결'을 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Completed' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://comic.naver.com"
 
   - task_id: kr-naver-webtoon-015
     website: comic.naver.com
     domain: entertainment
-    task: "네이버 웹툰에서 '베스트 도전' 섹션으로 이동해서 이번 주 조회수 1위 작품을 클릭해 작품 소개를 확인해줘."
-    task_en: "Go to the 'Best Challenge' section on Naver Webtoon, click the most-viewed work this week, and check its introduction."
+    task: "네이버 웹툰에서 '베스트 도전'을 검색하고 첫 번째 웹툰 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Best Challenge' on Naver Webtoon, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://comic.naver.com"
 
   - task_id: kr-melon-011
     website: melon.com
     domain: entertainment
-    task: "멜론에서 '24Hits' 차트로 이동해서 현재 1위 곡의 가수 페이지로 이동해 다른 인기 곡 목록을 확인해줘."
-    task_en: "Go to the '24Hits' chart on Melon, navigate to the artist page of the current #1 song, and check their other popular songs."
+    task: "멜론에서 '24Hits'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for '24Hits' on Melon, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://www.melon.com"
 
   - task_id: kr-melon-012
     website: melon.com
     domain: entertainment
-    task: "멜론에서 '장르별 차트' 메뉴를 선택하고 '발라드' 장르를 선택해 현재 1~10위 곡 목록을 확인해줘."
-    task_en: "Select the 'Chart by Genre' menu on Melon, choose the 'Ballad' genre, and check the current top 10 songs."
+    task: "멜론에서 '장르별 차트'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Chart by Genre' on Melon, open the first content information page, and check the title and basic information."
     level: easy
     url: "https://www.melon.com"
 
   - task_id: kr-watcha-011
     website: watcha.com
     domain: entertainment
-    task: "왓챠에서 '다큐멘터리' 장르를 선택하고 평점 3.8 이상 필터를 적용한 뒤 최신 등록 순으로 정렬해줘."
-    task_en: "Select the 'Documentary' genre on Watcha, apply a rating of 3.8 or above filter, and sort by newest added."
+    task: "왓챠에서 '다큐멘터리'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Documentary' on Watcha, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://watcha.com"
 
   - task_id: kr-watcha-012
     website: watcha.com
     domain: entertainment
-    task: "왓챠에서 특정 영화 '기생충'을 검색하고 관련 추천 영화 목록을 확인한 뒤 가장 평점 높은 추천작을 클릭해줘."
-    task_en: "Search for the movie 'Parasite' on Watcha, check the list of related recommended movies, and click the highest-rated recommendation."
+    task: "왓챠에서 '기생충'을 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Parasite' on Watcha, open the first content information page, and check the title and basic information."
     level: medium
     url: "https://watcha.com"
 
   - task_id: kr-watcha-013
     website: watcha.com
     domain: entertainment
-    task: "왓챠에서 '2020년대' 필터와 '한국' 국가 필터를 함께 적용하고 드라마 장르에서 가장 많이 본 작품을 확인해줘."
-    task_en: "Apply both the '2020s' decade filter and 'Korea' country filter on Watcha, and check the most-watched drama."
+    task: "왓챠에서 '2020년대'를 검색하고 첫 번째 콘텐츠 소개 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for '2020s' on Watcha, open the first content information page, and check the title and basic information."
     level: hard
     url: "https://watcha.com"

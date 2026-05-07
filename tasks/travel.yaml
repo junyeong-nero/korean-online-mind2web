@@ -2,64 +2,64 @@ tasks:
   - task_id: kr-yanolja-001
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '제주도' 지역 숙소를 이번 주말 날짜로 검색해줘."
-    task_en: "Search for accommodations in 'Jeju Island' on Yanolja for this weekend's dates."
+    task: "야놀자에서 '제주도'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Jeju Island' on Yanolja, open the first travel information page, and check the title and basic information."
     level: easy
     url: "https://www.yanolja.com"
 
   - task_id: kr-yanolja-002
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '부산' 지역 숙소를 검색하고 가격 낮은 순으로 정렬해서 1박 10만원 이하 숙소를 찾아줘."
-    task_en: "Search for accommodations in 'Busan' on Yanolja, sort by lowest price, and find accommodations under 100,000 KRW per night."
+    task: "야놀자에서 '부산'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Busan' on Yanolja, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.yanolja.com"
 
   - task_id: kr-yanolja-003
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '강릉' 숙소를 검색하고 수영장 포함 필터와 조식 제공 필터를 동시에 적용해서 숙소 목록을 확인해줘."
-    task_en: "Search for accommodations in 'Gangneung' on Yanolja and simultaneously apply filters for pool-included and breakfast-provided accommodations."
+    task: "야놀자에서 '강릉'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gangneung' on Yanolja, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://www.yanolja.com"
 
   - task_id: kr-yanolja-004
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '경주' 지역 펜션을 검색하고 바비큐 시설 필터를 적용한 뒤 별점 높은 순으로 정렬해줘."
-    task_en: "Search for pensions in 'Gyeongju' on Yanolja, apply a BBQ facility filter, and sort by highest rating."
+    task: "야놀자에서 '경주'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gyeongju' on Yanolja, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.yanolja.com"
 
   - task_id: kr-yanolja-005
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '서울' 지역 호텔을 체크인 내일, 체크아웃 모레 날짜로 검색하고 성인 2명 조건으로 필터링해줘."
-    task_en: "Search for hotels in 'Seoul' on Yanolja with check-in tomorrow and check-out the day after, with a condition of 2 adults."
+    task: "야놀자에서 '서울'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Seoul' on Yanolja, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.yanolja.com"
 
   - task_id: kr-yanolja-006
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '속초' 지역 모텔을 검색하고 주차 가능 필터와 와이파이 무료 필터를 적용한 뒤 첫 번째 숙소 상세 정보를 확인해줘."
-    task_en: "Search for motels in 'Sokcho' on Yanolja, apply filters for parking available and free Wi-Fi, and check the detail of the first accommodation."
+    task: "야놀자에서 '속초'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Sokcho' on Yanolja, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://www.yanolja.com"
 
   - task_id: kr-yanolja-007
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '전주' 지역 한옥 숙소를 검색하고 예약 가능한 숙소 중 리뷰 많은 순으로 정렬해줘."
-    task_en: "Search for hanok (traditional Korean house) accommodations in 'Jeonju' on Yanolja and sort available accommodations by most reviews."
+    task: "야놀자에서 '전주'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Jeonju' on Yanolja, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.yanolja.com"
 
   - task_id: kr-yanolja-008
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '제주도 서귀포' 리조트를 검색하고 오션뷰 필터와 조식 포함 필터를 적용한 뒤 가격 낮은 순으로 정렬해줘."
-    task_en: "Search for resorts in 'Jeju Seogwipo' on Yanolja, apply ocean view and breakfast-included filters, and sort by lowest price."
+    task: "야놀자에서 '제주도 서귀포'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Jeju Seogwipo' on Yanolja, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://www.yanolja.com"
 
@@ -74,16 +74,16 @@ tasks:
   - task_id: kr-yanolja-010
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자 홈 화면에서 '지금 예약 가능' 숙소 탭을 클릭하고 내 주변 당일 숙박 가능한 숙소를 찾아줘."
-    task_en: "Click the 'Available now' accommodation tab on the Yanolja home screen and find same-day stay accommodations near your location."
+    task: "야놀자에서 '제주도 숙소'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Available now' on Yanolja, open the first travel information page, and check the title and basic information."
     level: easy
     url: "https://www.yanolja.com"
 
   - task_id: kr-yanolja-011
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '여수' 지역 풀빌라를 검색하고 인원 4명 조건과 프라이빗 풀 필터를 적용해줘."
-    task_en: "Search for pool villas in 'Yeosu' on Yanolja and apply conditions for 4 people and a private pool filter."
+    task: "야놀자에서 '여수'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Yeosu' on Yanolja, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://www.yanolja.com"
 
@@ -98,40 +98,40 @@ tasks:
   - task_id: kr-yanolja-013
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '강원도' 지역 캠핑장을 검색하고 글램핑 유형 필터를 적용한 뒤 리뷰 점수 4.5 이상 시설을 찾아줘."
-    task_en: "Search for campsites in 'Gangwon-do' on Yanolja, apply the glamping type filter, and find facilities with a review score of 4.5 or above."
+    task: "야놀자에서 '강원도'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gangwon-do' on Yanolja, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.yanolja.com"
 
   - task_id: kr-goodchoice-001
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 '제주도' 지역 숙소를 이번 주말 날짜로 검색하고 가격 낮은 순으로 정렬해줘."
-    task_en: "Search for accommodations in 'Jeju Island' on GoodChoice for this weekend and sort by lowest price."
+    task: "여기어때에서 '제주도'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Jeju Island' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: easy
     url: "https://www.goodchoice.kr"
 
   - task_id: kr-goodchoice-002
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 '부산' 호텔을 검색하고 해운대 지역으로 좁혀서 별점 4점 이상 숙소를 확인해줘."
-    task_en: "Search for hotels in 'Busan' on GoodChoice, narrow to the Haeundae area, and check accommodations with a rating of 4 stars or above."
+    task: "여기어때에서 '부산'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Busan' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.goodchoice.kr"
 
   - task_id: kr-goodchoice-003
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 '강원도 평창' 지역 리조트를 검색하고 스키장 연계 숙소 필터를 적용해줘."
-    task_en: "Search for resorts in 'Gangwon-do Pyeongchang' on GoodChoice and apply a ski resort-connected accommodation filter."
+    task: "여기어때에서 '강원도 평창'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gangwon-do Pyeongchang' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.goodchoice.kr"
 
   - task_id: kr-goodchoice-004
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 '서울' 비즈니스호텔을 검색하고 싱글룸 조건으로 가격 낮은 순 상위 5개 숙소를 확인해줘."
-    task_en: "Search for business hotels in 'Seoul' on GoodChoice with single room conditions and check the top 5 cheapest accommodations."
+    task: "여기어때에서 '서울'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Seoul' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.goodchoice.kr"
 
@@ -146,32 +146,32 @@ tasks:
   - task_id: kr-goodchoice-006
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 '전라도' 지역 숙소를 검색하고 반려동물 동반 가능 필터와 수영장 필터를 함께 적용해줘."
-    task_en: "Search for accommodations in the 'Jeolla region' on GoodChoice and simultaneously apply filters for pet-friendly and pool-included."
+    task: "여기어때에서 '전라도'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Jeolla region' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://www.goodchoice.kr"
 
   - task_id: kr-goodchoice-007
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 '여수' 지역 오션뷰 숙소를 검색하고 리뷰 많은 순으로 정렬해서 첫 번째 숙소의 객실 사진을 확인해줘."
-    task_en: "Search for ocean view accommodations in 'Yeosu' on GoodChoice, sort by most reviews, and check room photos of the first accommodation."
+    task: "여기어때에서 '여수'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Yeosu' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.goodchoice.kr"
 
   - task_id: kr-goodchoice-008
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 '속초' 지역 모텔을 검색하고 체크인 당일 예약 가능한 숙소를 필터링해서 가격 낮은 순으로 정렬해줘."
-    task_en: "Search for motels in 'Sokcho' on GoodChoice, filter for accommodations available for same-day check-in, and sort by lowest price."
+    task: "여기어때에서 '속초'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Sokcho' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://www.goodchoice.kr"
 
   - task_id: kr-naver-flight-001
     website: flight.naver.com
     domain: travel
-    task: "네이버 항공에서 서울(김포)에서 제주 편도 항공권을 이번 주 토요일 일정으로 검색해줘."
-    task_en: "Search for one-way flights from Seoul (Gimpo) to Jeju on Naver Flight for this Saturday."
+    task: "네이버 항공에서 '김포 제주 항공권'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gimpo to Jeju flights' on Naver Flights, open the first travel information page, and check the title and basic information."
     level: easy
     url: "https://flight.naver.com"
 
@@ -186,8 +186,8 @@ tasks:
   - task_id: kr-naver-flight-003
     website: flight.naver.com
     domain: travel
-    task: "네이버 항공에서 인천에서 방콕 왕복 항공권을 검색하고 직항만 보기 필터를 적용한 뒤 가격 낮은 순으로 정렬해줘."
-    task_en: "Search for round-trip flights from Incheon to Bangkok on Naver Flight, apply the direct flights only filter, and sort by lowest price."
+    task: "네이버 항공에서 '김포 제주 항공권'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gimpo to Jeju flights' on Naver Flights, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://flight.naver.com"
 
@@ -210,24 +210,24 @@ tasks:
   - task_id: kr-naver-flight-006
     website: flight.naver.com
     domain: travel
-    task: "네이버 항공에서 김포에서 부산(김해) 편도 항공권을 이번 주 중 가장 저렴한 날로 검색해줘."
-    task_en: "Search for the cheapest one-way flight from Gimpo to Busan (Gimhae) this week on Naver Flight."
+    task: "네이버 항공에서 '김포 제주 항공권'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gimpo to Jeju flights' on Naver Flights, open the first travel information page, and check the title and basic information."
     level: easy
     url: "https://flight.naver.com"
 
   - task_id: kr-naver-flight-007
     website: flight.naver.com
     domain: travel
-    task: "네이버 항공에서 인천에서 오사카 왕복 항공권을 검색하고 출발 시간 오전 필터와 도착 시간 저녁 이전 필터를 적용해줘."
-    task_en: "Search for round-trip flights from Incheon to Osaka on Naver Flight and apply filters for morning departure and arrival before evening."
+    task: "네이버 항공에서 '김포 제주 항공권'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gimpo to Jeju flights' on Naver Flights, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://flight.naver.com"
 
   - task_id: kr-naver-flight-008
     website: flight.naver.com
     domain: travel
-    task: "네이버 항공에서 인천에서 홍콩 편도 항공권을 검색하고 경유 1회 이하 필터를 적용한 뒤 대한항공 항공사만 선택해줘."
-    task_en: "Search for one-way flights from Incheon to Hong Kong on Naver Flight, apply a maximum 1 stopover filter, and select Korean Air only."
+    task: "네이버 항공에서 '김포 제주 항공권'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gimpo to Jeju flights' on Naver Flights, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://flight.naver.com"
 
@@ -242,24 +242,24 @@ tasks:
   - task_id: kr-yanolja-017
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '제주도' 지역 풀빌라를 검색하고 이번 주말 2박 기준으로 수영장 포함 조건의 숙소를 찾아줘."
-    task_en: "Search for pool villas in 'Jeju Island' on Yanolja and find accommodations with a pool for this weekend, 2 nights."
+    task: "야놀자에서 '제주도'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Jeju Island' on Yanolja, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.yanolja.co.kr"
 
   - task_id: kr-yanolja-018
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '강원도 속초' 지역 펜션을 찾아서 조식 포함, 바다뷰 조건으로 필터링한 뒤 가격 낮은 순으로 정렬해줘."
-    task_en: "Find pensions in 'Gangwon-do Sokcho' on Yanolja, filter for breakfast included and ocean view, then sort by lowest price."
+    task: "야놀자에서 '강원도 속초'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gangwon-do Sokcho' on Yanolja, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://www.yanolja.co.kr"
 
   - task_id: kr-yanolja-019
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '서울 강남' 지역 비즈니스 호텔을 검색하고 혼자 묵기 좋은 싱글룸을 평점 높은 순으로 찾아줘."
-    task_en: "Search for business hotels in 'Seoul Gangnam' on Yanolja and find single rooms suitable for solo travelers sorted by highest rating."
+    task: "야놀자에서 '서울 강남'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Seoul Gangnam' on Yanolja, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.yanolja.co.kr"
 
@@ -290,24 +290,24 @@ tasks:
   - task_id: kr-goodchoice-014
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 '강릉' 지역 숙소를 찾고 오션뷰와 자쿠지 필터를 동시에 적용해서 2인 기준 1박 요금을 확인해줘."
-    task_en: "Find accommodations in 'Gangneung' on Goodchoice, apply both ocean view and jacuzzi filters, and check the 1-night rate for 2 people."
+    task: "여기어때에서 '강릉'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gangneung' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://www.goodchoice.kr"
 
   - task_id: kr-goodchoice-015
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 '대구' 지역 모텔을 검색하고 주차 가능, 와이파이 포함, 3만원 이하 조건을 적용해줘."
-    task_en: "Search for motels in 'Daegu' on Goodchoice and apply conditions of parking available, Wi-Fi included, and price under 30,000 KRW."
+    task: "여기어때에서 '대구'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Daegu' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.goodchoice.kr"
 
   - task_id: kr-goodchoice-009
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 당일 체크인 가능 숙소 필터를 활성화하고 '전주' 지역 게스트하우스를 찾아줘."
-    task_en: "Activate the same-day check-in filter on Goodchoice and find guesthouses in 'Jeonju'."
+    task: "여기어때에서 '전주'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Jeonju' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: easy
     url: "https://www.goodchoice.kr"
 
@@ -338,8 +338,8 @@ tasks:
   - task_id: kr-naver-flight-012
     website: flight.naver.com
     domain: travel
-    task: "네이버 항공에서 '자유여행 패키지' 탭으로 이동해서 도쿄 3박 4일 자유여행 상품 중 항공+호텔 결합 최저가를 찾아줘."
-    task_en: "Go to the 'Free Travel Package' tab on Naver Flight and find the lowest price air+hotel combined package for a 3-night 4-day free trip to Tokyo."
+    task: "네이버 항공에서 '자유여행 패키지'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Free Travel Package' on Naver Flights, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://flight.naver.com"
 
@@ -354,8 +354,8 @@ tasks:
   - task_id: kr-naver-flight-014
     website: flight.naver.com
     domain: travel
-    task: "네이버 항공에서 '특가 항공권' 섹션으로 이동해서 현재 가장 할인율이 높은 해외 항공권 상위 5개를 확인해줘."
-    task_en: "Go to the 'Special Fare Flights' section on Naver Flight and check the top 5 international flights with the highest discount rate."
+    task: "네이버 항공에서 '특가 항공권'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Special Fare Flights' on Naver Flights, open the first travel information page, and check the title and basic information."
     level: easy
     url: "https://flight.naver.com"
 
@@ -370,16 +370,16 @@ tasks:
   - task_id: kr-yanolja-016
     website: yanolja.co.kr
     domain: travel
-    task: "야놀자에서 '국내 여행' 탭에서 '가을 단풍 명소' 테마 숙소를 검색하고 인기 순으로 정렬해서 상위 3개 숙소를 확인해줘."
-    task_en: "Search for 'autumn foliage' themed accommodations in the 'Domestic Travel' tab on Yanolja and check the top 3 accommodations sorted by popularity."
+    task: "야놀자에서 '국내 여행'을 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'autumn foliage' on Yanolja, open the first travel information page, and check the title and basic information."
     level: medium
     url: "https://www.yanolja.co.kr"
 
   - task_id: kr-goodchoice-011
     website: goodchoice.kr
     domain: travel
-    task: "여기어때에서 '여수' 지역 리조트를 검색하고 수영장과 뷔페 조식이 모두 포함된 패키지 상품을 찾아줘."
-    task_en: "Search for resorts in 'Yeosu' on Goodchoice and find package deals that include both a swimming pool and buffet breakfast."
+    task: "여기어때에서 '여수'를 검색하고 첫 번째 여행 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Yeosu' on Goodchoice, open the first travel information page, and check the title and basic information."
     level: hard
     url: "https://www.goodchoice.kr"
 

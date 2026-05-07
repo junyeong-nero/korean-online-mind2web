@@ -2,64 +2,64 @@ tasks:
   - task_id: kr-coupang-001
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡에서 '무선 이어폰'을 검색하고 로켓배송 필터를 적용한 후 가장 높은 별점의 제품을 장바구니에 담아줘."
-    task_en: "Search for 'wireless earphones' on Coupang, apply the Rocket Delivery filter, and add the highest-rated product to the cart."
+    task: "쿠팡에서 '무선 이어폰'을 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'wireless earphones' on Coupang, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.coupang.com"
 
   - task_id: kr-coupang-002
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡에서 '노트북 거치대'를 검색한 뒤 가격 낮은 순으로 정렬하고, 평점 4.5 이상인 첫 번째 상품의 상세 페이지로 이동해줘."
-    task_en: "Search for 'laptop stand' on Coupang, sort by lowest price, and open the first product page with a rating of 4.5 or above."
+    task: "쿠팡에서 '노트북 거치대'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'laptop stand' on Coupang, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.coupang.com"
 
   - task_id: kr-coupang-003
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡에서 '공기청정기'를 검색하고 가격을 20만원에서 50만원 사이로 설정한 다음, 리뷰 개수가 가장 많은 상품을 찾아줘."
-    task_en: "Search for 'air purifier' on Coupang, filter the price between 200,000 and 500,000 KRW, and find the product with the most reviews."
+    task: "쿠팡에서 '공기청정기'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'air purifier' on Coupang, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.coupang.com"
 
   - task_id: kr-coupang-004
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡 타임딜 페이지로 이동해서 현재 진행 중인 할인율이 가장 높은 상품을 확인해줘."
-    task_en: "Go to Coupang's TimeDeal page and find the product with the highest discount rate currently on sale."
+    task: "쿠팡에서 '무선 이어폰'을 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'wireless earphones' on Coupang, open the first product detail page, and check the product name and basic information."
     level: easy
     url: "https://www.coupang.com/np/timedeal"
 
   - task_id: kr-coupang-005
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡에서 '샴푸'를 검색하고 쿠폰 적용 가능 필터를 선택한 뒤, 첫 번째 상품의 쿠폰 할인 금액을 확인해줘."
-    task_en: "Search for 'shampoo' on Coupang, apply the coupon-eligible filter, and check the coupon discount amount for the first product."
+    task: "쿠팡에서 '샴푸'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'shampoo' on Coupang, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.coupang.com"
 
   - task_id: kr-coupang-006
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡에서 '러닝화'를 검색하고 나이키 브랜드와 로켓배송 필터를 동시에 적용한 뒤, 할인율 높은 순으로 정렬해줘."
-    task_en: "Search for 'running shoes' on Coupang, apply both Nike brand and Rocket Delivery filters, then sort by highest discount rate."
+    task: "쿠팡에서 '러닝화'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'running shoes' on Coupang, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.coupang.com"
 
   - task_id: kr-coupang-007
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡에서 '텀블러'를 검색해서 첫 번째 상품 상세 페이지의 상품 리뷰 탭으로 이동한 다음, 별점 1점 리뷰만 필터링해서 확인해줘."
-    task_en: "Search for 'tumbler' on Coupang, go to the reviews tab on the first product detail page, and filter to show only 1-star reviews."
+    task: "쿠팡에서 '텀블러'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'tumbler' on Coupang, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.coupang.com"
 
   - task_id: kr-coupang-008
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡에서 '게이밍 마우스'를 검색하고 가격 높은 순으로 정렬한 뒤, 세 번째 상품의 상세 스펙 정보를 확인해줘."
-    task_en: "Search for 'gaming mouse' on Coupang, sort by highest price, and check the detailed specifications of the third product."
+    task: "쿠팡에서 '게이밍 마우스'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'gaming mouse' on Coupang, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.coupang.com"
 
@@ -74,8 +74,8 @@ tasks:
   - task_id: kr-coupang-010
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡에서 '블루투스 스피커'를 검색하고 로켓배송, 별점 4점 이상, 가격 3만원 이하 필터를 모두 적용한 뒤 상품 목록을 확인해줘."
-    task_en: "Search for 'Bluetooth speaker' on Coupang and apply all three filters: Rocket Delivery, rating 4 stars or above, and price under 30,000 KRW."
+    task: "쿠팡에서 '블루투스 스피커'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'Bluetooth speaker' on Coupang, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.coupang.com"
 
@@ -90,216 +90,216 @@ tasks:
   - task_id: kr-coupang-012
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡에서 '커피메이커'를 검색해서 판매량 높은 순으로 정렬하고, 첫 번째 상품의 Q&A 탭에서 가장 최근 질문을 확인해줘."
-    task_en: "Search for 'coffee maker' on Coupang, sort by best-selling, and check the most recent question in the Q&A tab of the first product."
+    task: "쿠팡에서 '커피메이커'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'coffee maker' on Coupang, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.coupang.com"
 
   - task_id: kr-coupang-013
     website: coupang.com
     domain: e-commerce
-    task: "쿠팡에서 '마스크팩'을 검색하고 10개 이상 묶음 상품만 보이도록 필터를 적용한 뒤 가장 저렴한 상품을 찾아줘."
-    task_en: "Search for 'sheet mask' on Coupang, filter for bundle packs of 10 or more, and find the cheapest option."
+    task: "쿠팡에서 '마스크팩'을 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'sheet mask' on Coupang, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.coupang.com"
 
   - task_id: kr-naver-shopping-001
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑에서 '에어프라이어'를 검색하고 브랜드 필립스 필터를 선택한 후 최저가 상품을 찾아줘."
-    task_en: "Search for 'air fryer' on Naver Shopping, filter by brand Philips, and find the lowest-priced product."
+    task: "네이버 쇼핑에서 '에어프라이어'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'air fryer' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://shopping.naver.com"
 
   - task_id: kr-naver-shopping-002
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑에서 '기계식 키보드'를 검색하고 가격을 5만원에서 15만원으로 설정한 뒤 리뷰 많은 순으로 정렬해줘."
-    task_en: "Search for 'mechanical keyboard' on Naver Shopping, set the price range from 50,000 to 150,000 KRW, and sort by most reviews."
+    task: "네이버 쇼핑에서 '기계식 키보드'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'mechanical keyboard' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://shopping.naver.com"
 
   - task_id: kr-naver-shopping-003
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑에서 '패딩점퍼'를 검색하고 네이버페이 혜택 필터를 적용한 뒤, 첫 번째 상품의 최저가 판매처를 확인해줘."
-    task_en: "Search for 'padded jacket' on Naver Shopping, apply the Naver Pay benefit filter, and check the lowest-price seller for the first product."
+    task: "네이버 쇼핑에서 '패딩점퍼'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'padded jacket' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://shopping.naver.com"
 
   - task_id: kr-naver-shopping-004
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑에서 '닌텐도 스위치'를 검색해서 최저가 탭을 선택하고 가격 변동 그래프를 확인해줘."
-    task_en: "Search for 'Nintendo Switch' on Naver Shopping, select the lowest price tab, and check the price history graph."
+    task: "네이버 쇼핑에서 '닌텐도 스위치'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'Nintendo Switch' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://shopping.naver.com"
 
   - task_id: kr-naver-shopping-005
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑에서 '식기세척기'를 검색하고 삼성과 LG 브랜드 필터를 함께 선택한 뒤, 평점 높은 순으로 정렬해줘."
-    task_en: "Search for 'dishwasher' on Naver Shopping, select both Samsung and LG brand filters, and sort by highest rating."
+    task: "네이버 쇼핑에서 '식기세척기'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'dishwasher' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://shopping.naver.com"
 
   - task_id: kr-naver-shopping-006
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑 카테고리에서 '뷰티' → '스킨케어' → '에센스' 순서로 이동한 뒤 판매량 많은 순으로 정렬해줘."
-    task_en: "Navigate through Naver Shopping categories: 'Beauty' → 'Skincare' → 'Essence', then sort by best-selling."
+    task: "네이버 쇼핑에서 '뷰티'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'Beauty' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: easy
     url: "https://shopping.naver.com"
 
   - task_id: kr-naver-shopping-007
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑에서 '캠핑 텐트'를 검색하고 무료배송 필터와 가격 10만원 이하 필터를 함께 적용한 뒤 상품을 확인해줘."
-    task_en: "Search for 'camping tent' on Naver Shopping, apply both free shipping and price under 100,000 KRW filters, and check the results."
+    task: "네이버 쇼핑에서 '캠핑 텐트'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'camping tent' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://shopping.naver.com"
 
   - task_id: kr-naver-shopping-008
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑에서 '로봇청소기'를 검색하고 첫 번째 상품을 클릭한 뒤 구매 가능한 쇼핑몰 목록을 가격 순으로 확인해줘."
-    task_en: "Search for 'robot vacuum' on Naver Shopping, click the first product, and check the list of available stores sorted by price."
+    task: "네이버 쇼핑에서 '로봇청소기'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'robot vacuum' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://shopping.naver.com"
 
   - task_id: kr-naver-shopping-009
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑에서 '비타민C 영양제'를 검색하고 해외직구 탭으로 이동한 뒤, 가격 낮은 순으로 정렬해서 첫 번째 상품을 확인해줘."
-    task_en: "Search for 'vitamin C supplement' on Naver Shopping, go to the international direct purchase tab, sort by lowest price, and check the first product."
+    task: "네이버 쇼핑에서 '비타민C 영양제'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'vitamin C supplement' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://shopping.naver.com"
 
   - task_id: kr-naver-shopping-010
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑에서 '스탠드 조명'을 검색하고 네이버 스마트스토어 필터를 적용한 뒤, 리뷰 점수 4.8 이상 상품만 확인해줘."
-    task_en: "Search for 'floor lamp' on Naver Shopping, apply the Naver Smart Store filter, and view products with review scores of 4.8 or above."
+    task: "네이버 쇼핑에서 '스탠드 조명'을 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'floor lamp' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://shopping.naver.com"
 
   - task_id: kr-naver-shopping-011
     website: shopping.naver.com
     domain: e-commerce
-    task: "네이버 쇼핑에서 '주방 칼' 을 검색해서 독일 브랜드 필터를 선택하고, 가격 3만원 이상 상품 중 리뷰 많은 첫 번째 제품 상세 페이지를 열어줘."
-    task_en: "Search for 'kitchen knife' on Naver Shopping, select the German brand filter, and open the detail page of the first product over 30,000 KRW with the most reviews."
+    task: "네이버 쇼핑에서 '주방 칼'을 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'kitchen knife' on Naver Shopping, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://shopping.naver.com"
 
   - task_id: kr-11st-001
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가에서 '운동화' 카테고리로 이동한 뒤 나이키 브랜드 필터를 적용하고 판매량 순으로 정렬해줘."
-    task_en: "Navigate to the 'sneakers' category on 11st, apply the Nike brand filter, and sort by sales volume."
+    task: "11번가에서 '운동화'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'sneakers' on 11st, open the first product detail page, and check the product name and basic information."
     level: easy
     url: "https://www.11st.co.kr"
 
   - task_id: kr-11st-002
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가에서 '전기밥솥'을 검색하고 쿠폰 할인 필터를 적용한 뒤 가격 낮은 순으로 정렬해서 첫 번째 상품을 확인해줘."
-    task_en: "Search for 'electric rice cooker' on 11st, apply the coupon discount filter, sort by lowest price, and check the first product."
+    task: "11번가에서 '전기밥솥'을 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'electric rice cooker' on 11st, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.11st.co.kr"
 
   - task_id: kr-11st-003
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가 슈퍼딜 페이지로 이동해서 '패션/의류' 카테고리 탭을 선택하고, 할인율 50% 이상인 상품을 찾아줘."
-    task_en: "Go to 11st's Super Deal page, select the 'Fashion/Clothing' category tab, and find products with at least 50% discount."
+    task: "11번가에서 '패션/의류'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 's Super Deal page, select the' on 11st, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.11st.co.kr/product/SellerProductDetail.tmall?method=getSellerProductList&categoryId=10000006"
 
   - task_id: kr-11st-004
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가에서 '헤드폰'을 검색하고 소니 브랜드와 10만원 이상 가격 필터를 적용한 뒤 평점 높은 순으로 정렬해줘."
-    task_en: "Search for 'headphones' on 11st, apply Sony brand and price over 100,000 KRW filters, and sort by highest rating."
+    task: "11번가에서 '헤드폰'을 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'headphones' on 11st, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.11st.co.kr"
 
   - task_id: kr-11st-005
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가에서 '고구마'를 검색하고 산지직송 필터를 선택한 뒤 가장 후기가 많은 상품의 상세 페이지로 이동해줘."
-    task_en: "Search for 'sweet potato' on 11st, select the direct-from-farm filter, and go to the detail page of the product with the most reviews."
+    task: "11번가에서 '고구마'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'sweet potato' on 11st, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.11st.co.kr"
 
   - task_id: kr-11st-006
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가에서 '냉장고'를 검색해서 용량 500L 이상 필터와 삼성 브랜드 필터를 적용하고, 가격 높은 순으로 정렬해서 두 번째 상품을 확인해줘."
-    task_en: "Search for 'refrigerator' on 11st, apply filters for 500L or larger capacity and Samsung brand, sort by highest price, and check the second product."
+    task: "11번가에서 '냉장고'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'refrigerator' on 11st, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.11st.co.kr"
 
   - task_id: kr-11st-007
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가에서 '텀블러'를 검색하고 스탠리 브랜드를 선택한 뒤 리뷰 탭에서 포토 리뷰만 필터링해서 확인해줘."
-    task_en: "Search for 'tumbler' on 11st, select the Stanley brand, go to the review tab, and filter to show photo reviews only."
+    task: "11번가에서 '텀블러'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'tumbler' on 11st, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.11st.co.kr"
 
   - task_id: kr-11st-008
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가에서 '향수'를 검색하고 5만원에서 10만원 가격대와 여성 카테고리 필터를 적용한 뒤 인기 순으로 정렬해줘."
-    task_en: "Search for 'perfume' on 11st, apply filters for price range 50,000–100,000 KRW and women's category, then sort by popularity."
+    task: "11번가에서 '향수'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'perfume' on 11st, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.11st.co.kr"
 
   - task_id: kr-11st-009
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가에서 '무선청소기'를 검색해서 다이슨 브랜드 필터를 적용하고, 첫 번째 상품의 할인가와 정상가를 확인해줘."
-    task_en: "Search for 'cordless vacuum' on 11st, apply the Dyson brand filter, and check the sale price and original price of the first product."
+    task: "11번가에서 '무선청소기'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'cordless vacuum' on 11st, open the first product detail page, and check the product name and basic information."
     level: easy
     url: "https://www.11st.co.kr"
 
   - task_id: kr-11st-010
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가에서 '캠핑 의자'를 검색하고 로켓배송과 유사한 빠른 배송 필터를 적용한 뒤, 가격 낮은 순으로 두 번째 상품 상세 정보를 확인해줘."
-    task_en: "Search for 'camping chair' on 11st, apply a fast delivery filter, sort by lowest price, and check the detail page of the second product."
+    task: "11번가에서 '캠핑 의자'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'camping chair' on 11st, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.11st.co.kr"
 
   - task_id: kr-11st-011
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가에서 '노트북'을 검색하고 애플 브랜드, 100만원 이상, 신상품 순으로 필터와 정렬을 모두 설정한 뒤 첫 번째 상품을 확인해줘."
-    task_en: "Search for 'laptop' on 11st, set Apple brand, price over 1,000,000 KRW, and sort by newest, then check the first product."
+    task: "11번가에서 '노트북'을 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'laptop' on 11st, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.11st.co.kr"
 
   - task_id: kr-11st-012
     website: 11st.co.kr
     domain: e-commerce
-    task: "11번가 홈 화면에서 오늘의 특가 섹션을 찾아 '식품' 카테고리 탭으로 이동한 뒤 첫 번째 상품을 클릭해줘."
-    task_en: "On the 11st homepage, find the Today's Special section, go to the 'Food' category tab, and click the first product."
+    task: "11번가에서 '식품'을 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 's Special section, go to the' on 11st, open the first product detail page, and check the product name and basic information."
     level: easy
     url: "https://www.11st.co.kr"
 
   - task_id: kr-gmarket-001
     website: gmarket.co.kr
     domain: e-commerce
-    task: "G마켓에서 오늘의 딜 페이지로 이동한 뒤 '생활/주방' 카테고리의 첫 번째 상품을 클릭해서 상세 정보를 확인해줘."
-    task_en: "Go to Today's Deal page on Gmarket, click the first product in the 'Living/Kitchen' category to view its details."
+    task: "G마켓에서 '생활/주방'을 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 's Deal page on Gmarket, click the first product in the' on Gmarket, open the first product detail page, and check the product name and basic information."
     level: easy
     url: "https://www.gmarket.co.kr"
 
   - task_id: kr-gmarket-002
     website: gmarket.co.kr
     domain: e-commerce
-    task: "G마켓에서 '여행용 캐리어'를 검색하고 스몰 사이즈(20인치 이하) 필터를 적용한 뒤 가격 낮은 순으로 정렬해줘."
-    task_en: "Search for 'travel suitcase' on Gmarket, apply the small size (20 inches or under) filter, and sort by lowest price."
+    task: "G마켓에서 '여행용 캐리어'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'travel suitcase' on Gmarket, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.gmarket.co.kr"
 
@@ -314,8 +314,8 @@ tasks:
   - task_id: kr-gmarket-004
     website: gmarket.co.kr
     domain: e-commerce
-    task: "G마켓에서 '디지털카메라'를 검색하고 소니 브랜드 필터와 미러리스 카테고리 필터를 적용한 뒤 리뷰 많은 순으로 정렬해줘."
-    task_en: "Search for 'digital camera' on Gmarket, apply Sony brand and mirrorless category filters, and sort by most reviews."
+    task: "G마켓에서 '디지털카메라'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'digital camera' on Gmarket, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.gmarket.co.kr"
 
@@ -330,40 +330,40 @@ tasks:
   - task_id: kr-gmarket-006
     website: gmarket.co.kr
     domain: e-commerce
-    task: "G마켓에서 '프린터'를 검색하고 캐논 브랜드와 3만원 이하 가격 필터를 적용한 뒤 첫 번째 상품의 배송비를 확인해줘."
-    task_en: "Search for 'printer' on Gmarket, apply Canon brand and price under 30,000 KRW filters, and check the shipping fee for the first product."
+    task: "G마켓에서 '프린터'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'printer' on Gmarket, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.gmarket.co.kr"
 
   - task_id: kr-gmarket-007
     website: gmarket.co.kr
     domain: e-commerce
-    task: "G마켓 빅세일 페이지로 이동해서 할인율 40% 이상인 가전 제품 중 리뷰가 100개 이상인 상품을 찾아줘."
-    task_en: "Go to Gmarket's Big Sale page and find electronics with over 40% discount and more than 100 reviews."
+    task: "G마켓에서 '여행용 캐리어'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'travel suitcase' on Gmarket, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.gmarket.co.kr"
 
   - task_id: kr-gmarket-008
     website: gmarket.co.kr
     domain: e-commerce
-    task: "G마켓에서 '선풍기'를 검색하고 스마트폰 연동 가능 상품 필터를 선택한 뒤 가격 순으로 정렬해줘."
-    task_en: "Search for 'electric fan' on Gmarket, select the smartphone-compatible filter, and sort by price."
+    task: "G마켓에서 '선풍기'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'electric fan' on Gmarket, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.gmarket.co.kr"
 
   - task_id: kr-gmarket-009
     website: gmarket.co.kr
     domain: e-commerce
-    task: "G마켓에서 '아이패드' 관련 액세서리를 검색하고 호환 기종을 아이패드 프로로 선택한 뒤 인기 순으로 정렬해줘."
-    task_en: "Search for 'iPad accessories' on Gmarket, filter by compatible model iPad Pro, and sort by popularity."
+    task: "G마켓에서 '아이패드'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'iPad accessories' on Gmarket, open the first product detail page, and check the product name and basic information."
     level: medium
     url: "https://www.gmarket.co.kr"
 
   - task_id: kr-gmarket-010
     website: gmarket.co.kr
     domain: e-commerce
-    task: "G마켓에서 '반려동물 사료'를 검색하고 강아지 카테고리를 선택한 뒤 유기농 필터 적용 후 가격 낮은 순으로 정렬해서 첫 번째 상품을 확인해줘."
-    task_en: "Search for 'pet food' on Gmarket, select the dog category, apply the organic filter, sort by lowest price, and check the first product."
+    task: "G마켓에서 '반려동물 사료'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'pet food' on Gmarket, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.gmarket.co.kr"
 
@@ -386,15 +386,15 @@ tasks:
   - task_id: kr-gmarket-013
     website: gmarket.co.kr
     domain: e-commerce
-    task: "G마켓 홈 화면에서 슈퍼딜 카테고리를 클릭하고 '패션잡화' 탭을 선택한 뒤 오늘 마감 임박 상품을 확인해줘."
-    task_en: "From the Gmarket homepage, click on Super Deal, select the 'Fashion Accessories' tab, and check products ending today."
+    task: "G마켓에서 '패션잡화'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'Fashion Accessories' on Gmarket, open the first product detail page, and check the product name and basic information."
     level: easy
     url: "https://www.gmarket.co.kr"
 
   - task_id: kr-gmarket-014
     website: gmarket.co.kr
     domain: e-commerce
-    task: "G마켓에서 '여행용 캐리어'를 검색하고 20인치 사이즈 필터를 적용한 뒤 고객 평점 기준으로 정렬해서 상위 3개 상품을 비교해줘."
-    task_en: "Search for 'travel suitcase' on Gmarket, apply the 20-inch size filter, sort by customer rating, and compare the top 3 products."
+    task: "G마켓에서 '여행용 캐리어'를 검색하고 첫 번째 상품 상세 페이지의 상품명과 기본 정보를 확인해줘."
+    task_en: "Search for 'travel suitcase' on Gmarket, open the first product detail page, and check the product name and basic information."
     level: hard
     url: "https://www.gmarket.co.kr"

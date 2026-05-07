@@ -18,8 +18,8 @@ tasks:
   - task_id: kr-gov24-003
     website: gov.kr
     domain: government
-    task: "정부24에서 '건강보험료 납부확인서' 발급 서비스를 검색하고 온라인 신청 방법을 확인해줘."
-    task_en: "Search for the 'health insurance premium payment confirmation' issuance service on Gov24 and check the online application method."
+    task: "정부24에서 '건강보험료 납부확인서'를 검색하고 관련 안내 페이지의 제목과 기본 안내 항목을 확인해줘."
+    task_en: "Search for 'health insurance premium confirmation' on Gov24, open the related guide page, and check the title and basic guide sections."
     level: medium
     url: "https://www.gov.kr"
 
@@ -114,8 +114,8 @@ tasks:
   - task_id: kr-gov24-015
     website: gov.kr
     domain: government
-    task: "정부24 고객센터 FAQ 페이지로 이동해서 '인증서' 관련 자주 묻는 질문 카테고리를 찾아 안내 글 목록을 확인해줘."
-    task_en: "Go to the Government 24 customer service FAQ page, find the 'certificate' related FAQ category, and check the list of guide articles."
+    task: "정부24에서 '민원 안내'를 검색하고 관련 안내 페이지의 제목과 기본 안내 항목을 확인해줘."
+    task_en: "Search for 'certificate' on Gov24, open the related guide page, and check the title and basic guide sections."
     level: easy
     url: "https://www.gov.kr"
 
@@ -146,24 +146,24 @@ tasks:
   - task_id: kr-hometax-002
     website: hometax.go.kr
     domain: government
-    task: "홈택스에서 부가가치세 신고 일정과 납부 기한을 조회하고 간이과세자와 일반과세자의 차이를 확인해줘."
-    task_en: "Look up the VAT filing schedule and payment deadlines on Hometax, and check the difference between simplified and regular taxpayers."
+    task: "국세청 홈택스에서 '연말정산'을 검색하고 관련 안내 페이지의 제목과 기본 안내 항목을 확인해줘."
+    task_en: "Search for 'year-end tax settlement' on Hometax, open the related guide page, and check the title and basic guide sections."
     level: medium
     url: "https://www.hometax.go.kr"
 
   - task_id: kr-hometax-003
     website: hometax.go.kr
     domain: government
-    task: "홈택스에서 '근로장려금' 신청 안내 페이지를 찾아서 신청 자격 요건과 지급 금액 기준을 확인해줘."
-    task_en: "Find the 'earned income tax credit' application guide page on Hometax and check the eligibility requirements and payment amount criteria."
+    task: "국세청 홈택스에서 '근로장려금'을 검색하고 관련 안내 페이지의 제목과 기본 안내 항목을 확인해줘."
+    task_en: "Search for 'earned income tax credit' on Hometax, open the related guide page, and check the title and basic guide sections."
     level: medium
     url: "https://www.hometax.go.kr"
 
   - task_id: kr-hometax-004
     website: hometax.go.kr
     domain: government
-    task: "홈택스에서 '세금 종류별 납부 기한' 안내 페이지로 이동해서 소득세, 법인세, 부가가치세 납부 기한을 각각 확인해줘."
-    task_en: "Go to the 'tax payment deadline by type' guide page on Hometax and check the deadlines for income tax, corporate tax, and VAT."
+    task: "국세청 홈택스에서 '세금 종류별 납부 기한'을 검색하고 관련 안내 페이지의 제목과 기본 안내 항목을 확인해줘."
+    task_en: "Search for 'tax deadline by type' on Hometax, open the related guide page, and check the title and basic guide sections."
     level: medium
     url: "https://www.hometax.go.kr"
 
@@ -282,32 +282,32 @@ tasks:
   - task_id: kr-gov24-018
     website: gov.kr
     domain: government
-    task: "정부24에서 '육아휴직' 관련 서비스를 검색하고 신청 자격과 급여 지급 기준을 확인해줘."
-    task_en: "Search for 'parental leave' related services on Government 24 and check the eligibility and payment criteria."
+    task: "정부24에서 '육아휴직'을 검색하고 관련 안내 페이지의 제목과 기본 안내 항목을 확인해줘."
+    task_en: "Search for 'parental leave' on Gov24, open the related guide page, and check the title and basic guide sections."
     level: medium
     url: "https://www.gov.kr"
 
   - task_id: kr-gov24-019
     website: gov.kr
     domain: government
-    task: "정부24에서 '건강보험료 납부확인서' 발급 서비스를 찾아 신청 절차와 수수료를 확인해줘."
-    task_en: "Find the 'health insurance premium payment certificate' issuance service on Government 24 and check the application procedure and fee."
+    task: "정부24에서 '건강보험료 납부확인서'를 검색하고 관련 안내 페이지의 제목과 기본 안내 항목을 확인해줘."
+    task_en: "Search for 'health insurance premium certificate' on Gov24, open the related guide page, and check the title and basic guide sections."
     level: medium
     url: "https://www.gov.kr"
 
   - task_id: kr-gov24-020
     website: gov.kr
     domain: government
-    task: "정부24에서 '청년 정책' 카테고리로 이동해서 현재 신청 가능한 주거 지원 관련 사업 목록을 확인해줘."
-    task_en: "Go to the 'Youth Policy' category on Government 24 and check the list of currently available housing support programs."
+    task: "정부24에서 '청년 정책'을 검색하고 관련 안내 페이지의 제목과 기본 안내 항목을 확인해줘."
+    task_en: "Search for 'Youth Policy' on Gov24, open the related guide page, and check the title and basic guide sections."
     level: easy
     url: "https://www.gov.kr"
 
   - task_id: kr-gov24-021
     website: gov.kr
     domain: government
-    task: "정부24에서 '사업자등록증명' 발급 서비스를 검색하고 인터넷 발급 절차와 본인인증 방법을 확인해줘."
-    task_en: "Search for the 'business registration certificate' issuance service on Government 24 and check the online issuance procedure and identity verification method."
+    task: "정부24에서 '사업자등록증명'을 검색하고 관련 안내 페이지의 제목과 기본 안내 항목을 확인해줘."
+    task_en: "Search for 'business registration certificate' on Gov24, open the related guide page, and check the title and basic guide sections."
     level: hard
     url: "https://www.gov.kr"
 

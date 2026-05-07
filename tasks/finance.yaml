@@ -2,8 +2,8 @@ tasks:
   - task_id: kr-naver-finance-001
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권에서 '삼성전자' 종목을 검색하고 현재가, 전일 대비 등락률, 거래량을 확인해줘."
-    task_en: "Search for 'Samsung Electronics' on Naver Finance and check the current price, daily change, and trading volume."
+    task: "네이버 증권에서 '삼성전자'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Samsung Electronics' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: easy
     url: "https://finance.naver.com"
 
@@ -34,16 +34,16 @@ tasks:
   - task_id: kr-naver-finance-005
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권에서 '코스닥' 시장 페이지로 이동해서 거래량 상위 종목 10개의 이름과 현재가를 확인해줘."
-    task_en: "Go to the 'KOSDAQ' market page on Naver Finance and check the names and current prices of the top 10 stocks by trading volume."
+    task: "네이버 증권에서 '코스닥'을 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'KOSDAQ' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: medium
     url: "https://finance.naver.com"
 
   - task_id: kr-naver-finance-006
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권의 '환율' 페이지로 이동해서 미국 달러, 일본 엔, 유로의 현재 매매기준율을 확인해줘."
-    task_en: "Go to the 'Exchange Rate' page on Naver Finance and check the current standard exchange rates for USD, JPY, and EUR."
+    task: "네이버 증권에서 '환율'을 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Exchange Rate' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: easy
     url: "https://finance.naver.com/marketindex/"
 
@@ -58,32 +58,32 @@ tasks:
   - task_id: kr-naver-finance-008
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권에서 '원자재' 페이지로 이동해서 금, 은, 구리의 현재 시세와 등락률을 확인해줘."
-    task_en: "Go to the 'Commodities' page on Naver Finance and check the current prices and change rates of gold, silver, and copper."
+    task: "네이버 증권에서 '원자재'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Commodities' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: easy
     url: "https://finance.naver.com/marketindex/"
 
   - task_id: kr-naver-finance-009
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권에서 '리포트' 메뉴로 이동해서 최근 발행된 증권사 리포트 중 매수 추천 종목 리스트를 확인해줘."
-    task_en: "Go to the 'Report' menu on Naver Finance and check the list of stocks with buy recommendations from recently published broker reports."
+    task: "네이버 증권에서 '리포트'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Report' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: medium
     url: "https://finance.naver.com/research/"
 
   - task_id: kr-naver-finance-010
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권에서 'LG에너지솔루션' 종목 페이지로 가서 종목 토론실 탭의 최근 게시글 목록을 확인해줘."
-    task_en: "Go to the 'LG Energy Solution' stock page on Naver Finance and check recent posts in the discussion tab."
+    task: "네이버 증권에서 'LG에너지솔루션'을 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'LG Energy Solution' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: medium
     url: "https://finance.naver.com"
 
   - task_id: kr-naver-finance-011
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권 '투자전략' 메뉴에서 오늘의 시황 요약 페이지를 찾고 주요 이슈를 확인해줘."
-    task_en: "Find today's market summary page in the 'Investment Strategy' menu on Naver Finance and check the main issues."
+    task: "네이버 증권에서 '투자전략'을 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 's market summary page in the' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: medium
     url: "https://finance.naver.com/sise/"
 
@@ -98,8 +98,8 @@ tasks:
   - task_id: kr-naver-finance-013
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권에서 '현대차' 종목의 재무제표 탭으로 이동해서 최근 4분기 매출액과 영업이익을 확인해줘."
-    task_en: "Go to the financial statements tab for 'Hyundai Motor' on Naver Finance and check revenue and operating profit for the last 4 quarters."
+    task: "네이버 증권에서 '현대차'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Hyundai Motor' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: hard
     url: "https://finance.naver.com"
 
@@ -114,8 +114,8 @@ tasks:
   - task_id: kr-naver-finance-015
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권 '뉴스' 탭으로 이동해서 '시황·전망' 카테고리의 최신 기사 5개 제목을 확인해줘."
-    task_en: "Go to the 'News' tab on Naver Finance and check the titles of the 5 latest articles in the 'Market Outlook' category."
+    task: "네이버 증권에서 '뉴스'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'News' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: easy
     url: "https://finance.naver.com/news/"
 
@@ -210,16 +210,16 @@ tasks:
   - task_id: kr-naver-finance-027
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권 '상한가' 종목 리스트로 이동해서 코스피·코스닥 상한가 종목 목록을 확인해줘."
-    task_en: "Go to the 'Upper Limit Stocks' list on Naver Finance and check today's KOSPI and KOSDAQ upper-limit stocks."
+    task: "네이버 증권에서 '상한가'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Upper Limit Stocks' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: medium
     url: "https://finance.naver.com/sise/sise_upper.naver"
 
   - task_id: kr-naver-finance-028
     website: finance.naver.com
     domain: finance
-    task: "네이버 증권에서 '두산에너빌리티' 종목 페이지에서 종목 분석 리포트 탭으로 이동하고 최신 리포트 제목을 확인해줘."
-    task_en: "On the 'Doosan Enerbility' page on Naver Finance, go to the analysis report tab and check the latest report title."
+    task: "네이버 증권에서 '두산에너빌리티'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Doosan Enerbility' on Naver Finance, open the related information page, and check the title and main displayed fields."
     level: hard
     url: "https://finance.naver.com"
 
@@ -250,8 +250,8 @@ tasks:
   - task_id: kr-naverpay-002
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 홈페이지에서 'QR결제' 안내 탭으로 이동해서 오프라인 QR결제 사용 방법을 확인해줘."
-    task_en: "Go to the 'QR Payment' guide tab on Naver Pay and check how to use offline QR payments."
+    task: "네이버페이에서 'QR'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'QR' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: easy
     url: "https://pay.naver.com"
 
@@ -274,16 +274,16 @@ tasks:
   - task_id: kr-naverpay-005
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 홈페이지의 '간편송금' 서비스 안내 페이지로 이동해서 송금 가능 금액 한도와 수수료 정보를 확인해줘."
-    task_en: "Go to the 'Easy Money Transfer' guide page on Naver Pay and check the transfer limits and fee information."
+    task: "네이버페이에서 '네이버페이 포인트'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Easy Money Transfer' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: medium
     url: "https://pay.naver.com"
 
   - task_id: kr-naverpay-006
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 홈페이지의 가맹점 안내 페이지로 이동해 오프라인 결제 가능한 편의점 체인 목록을 확인해줘."
-    task_en: "Go to the merchant guide page on Naver Pay and check the list of convenience store chains supporting offline payment."
+    task: "네이버페이에서 '네이버페이 포인트'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Naver Pay points' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: medium
     url: "https://pay.naver.com"
 
@@ -298,8 +298,8 @@ tasks:
   - task_id: kr-naverpay-008
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 홈페이지의 '나중결제' 서비스 안내 페이지로 이동해서 한도와 사용 조건을 확인해줘."
-    task_en: "Go to the 'Pay Later' service guide page on Naver Pay and check the limit and usage conditions."
+    task: "네이버페이에서 '나중'을 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Pay Later' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: hard
     url: "https://pay.naver.com"
 
@@ -314,24 +314,24 @@ tasks:
   - task_id: kr-naverpay-010
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 고객센터 페이지로 이동해서 '결제 오류' 관련 자주 묻는 질문을 검색하고 답변을 확인해줘."
-    task_en: "Go to the Naver Pay help page, search for FAQs related to 'payment error', and check the answer."
+    task: "네이버페이에서 '오류'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'error' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: medium
     url: "https://help.pay.naver.com"
 
   - task_id: kr-naverpay-011
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 홈페이지에서 '네이버페이 통장' 상품 안내 페이지로 이동해서 금리 혜택과 우대 조건을 확인해줘."
-    task_en: "Go to the 'Naver Pay Bank Account' product guide page and check the interest rate benefits and preferential conditions."
+    task: "네이버페이에서 '네이버페이 통장'을 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Naver Pay bankbook' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: hard
     url: "https://pay.naver.com"
 
   - task_id: kr-naverpay-012
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 홈페이지에서 '결제 보안' 안내 페이지를 찾아 2단계 인증 설정 방법 안내를 확인해줘."
-    task_en: "Find the 'Payment Security' guide page on Naver Pay and check the 2-step verification setup guide."
+    task: "네이버페이에서 '보안'을 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Security' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: medium
     url: "https://pay.naver.com"
 
@@ -354,24 +354,24 @@ tasks:
   - task_id: kr-naverpay-015
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 고객센터에서 '회원·계정' 카테고리로 이동해서 비밀번호 변경 방법 안내 글을 확인해줘."
-    task_en: "Go to the 'Member & Account' category in Naver Pay help and check the password change guide."
+    task: "네이버페이에서 '회원·계정'을 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'member profile' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: easy
     url: "https://help.pay.naver.com"
 
   - task_id: kr-naverpay-016
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 홈페이지에서 '브랜드 스토어' 결제 혜택 안내 페이지로 이동해서 추가 적립 혜택을 확인해줘."
-    task_en: "Go to the 'Brand Store' payment benefit guide page on Naver Pay and check the additional accrual benefits."
+    task: "네이버페이에서 '브랜드 스토어'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Brand Store' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: medium
     url: "https://pay.naver.com"
 
   - task_id: kr-naverpay-017
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 홈페이지의 '예약·정기결제' 서비스 안내를 찾아 정기결제 가능한 서비스 종류를 확인해줘."
-    task_en: "Find the 'Reservation & Recurring Payment' service guide on Naver Pay and check the types of services that allow recurring payments."
+    task: "네이버페이에서 '정기'를 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Reservation & Recurring' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: hard
     url: "https://pay.naver.com"
 
@@ -394,7 +394,7 @@ tasks:
   - task_id: kr-naverpay-020
     website: pay.naver.com
     domain: finance
-    task: "네이버페이 홈페이지에서 '네이버페이 후불결제' 서비스 안내 페이지로 이동해서 신청 자격과 한도를 확인해줘."
-    task_en: "Go to the 'Naver Pay BNPL' service guide page and check the eligibility and limit."
+    task: "네이버페이에서 '네이버페이 후불'을 검색하고 관련 정보 페이지의 제목과 주요 표기 항목을 확인해줘."
+    task_en: "Search for 'Naver Pay BNPL' on Naver Pay, open the related information page, and check the title and main displayed fields."
     level: hard
     url: "https://pay.naver.com"

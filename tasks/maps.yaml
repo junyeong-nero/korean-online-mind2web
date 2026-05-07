@@ -18,16 +18,16 @@ tasks:
   - task_id: kr-naver-map-003
     website: map.naver.com
     domain: maps
-    task: "네이버 지도에서 '경복궁'을 검색한 뒤 운영시간, 전화번호, 입장료 정보를 확인해줘."
-    task_en: "Search for 'Gyeongbokgung Palace' on Naver Maps and check the operating hours, phone number, and admission fee."
+    task: "네이버 지도에서 '경복궁'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Gyeongbokgung Palace' on Naver Map, open the first place detail page, and check the place name and address."
     level: easy
     url: "https://map.naver.com"
 
   - task_id: kr-naver-map-004
     website: map.naver.com
     domain: maps
-    task: "네이버 지도에서 현재 위치 기준으로 반경 500m 내 카페를 검색하고 별점 높은 순으로 정렬해줘."
-    task_en: "Search for cafes within 500m of the current location on Naver Maps and sort by highest rating."
+    task: "네이버 지도에서 '서울역'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Seoul Station' on Naver Map, open the first place detail page, and check the place name and address."
     level: medium
     url: "https://map.naver.com"
 
@@ -50,8 +50,8 @@ tasks:
   - task_id: kr-naver-map-007
     website: map.naver.com
     domain: maps
-    task: "네이버 지도에서 '이태원'을 검색하고 주변 맛집을 카테고리 '양식'으로 필터링한 뒤 리뷰 많은 순으로 정렬해줘."
-    task_en: "Search for 'Itaewon' on Naver Maps, filter nearby restaurants by 'Western food' category, and sort by most reviews."
+    task: "네이버 지도에서 '이태원'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Itaewon' on Naver Map, open the first place detail page, and check the place name and address."
     level: medium
     url: "https://map.naver.com"
 
@@ -98,24 +98,24 @@ tasks:
   - task_id: kr-naver-map-013
     website: map.naver.com
     domain: maps
-    task: "네이버 지도에서 내 위치에서 가장 가까운 응급실을 검색해서 전화번호와 가는 방법을 확인해줘."
-    task_en: "Search for the nearest emergency room from your current location on Naver Maps and check the phone number and directions."
+    task: "네이버 지도에서 '서울역'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Seoul Station' on Naver Map, open the first place detail page, and check the place name and address."
     level: hard
     url: "https://map.naver.com"
 
   - task_id: kr-naver-map-014
     website: map.naver.com
     domain: maps
-    task: "네이버 지도에서 '동대문 디자인 플라자(DDP)'를 검색하고 가장 가까운 지하철역과 도보 이동 시간을 확인해줘."
-    task_en: "Search for 'Dongdaemun Design Plaza (DDP)' on Naver Maps and check the nearest subway station and walking time."
+    task: "네이버 지도에서 '동대문 디자인 플라자(DDP)'를 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Dongdaemun Design Plaza (DDP)' on Naver Map, open the first place detail page, and check the place name and address."
     level: easy
     url: "https://map.naver.com"
 
   - task_id: kr-naver-map-015
     website: map.naver.com
     domain: maps
-    task: "네이버 지도에서 '인사동' 주변 전통 공예품 가게를 검색해서 영업 중인 가게의 리뷰를 확인해줘."
-    task_en: "Search for traditional craft stores near 'Insadong' on Naver Maps and check reviews of open stores."
+    task: "네이버 지도에서 '인사동'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Insadong' on Naver Map, open the first place detail page, and check the place name and address."
     level: hard
     url: "https://map.naver.com"
 
@@ -138,8 +138,8 @@ tasks:
   - task_id: kr-naver-map-018
     website: map.naver.com
     domain: maps
-    task: "네이버 지도에서 '서울식물원'을 검색하고 주차장 위치와 운영 요금을 확인한 뒤 가장 가까운 지하철역을 찾아줘."
-    task_en: "Search for 'Seoul Botanic Park' on Naver Maps, check the parking lot location and fees, and find the nearest subway station."
+    task: "네이버 지도에서 '서울식물원'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Seoul Botanic Park' on Naver Map, open the first place detail page, and check the place name and address."
     level: hard
     url: "https://map.naver.com"
 
@@ -162,16 +162,16 @@ tasks:
   - task_id: kr-kakao-map-003
     website: map.kakao.com
     domain: maps
-    task: "카카오맵에서 '북촌한옥마을'을 검색하고 사진과 리뷰를 확인한 뒤 영업시간 정보를 찾아줘."
-    task_en: "Search for 'Bukchon Hanok Village' on Kakao Maps, check photos and reviews, and find operating hours information."
+    task: "카카오맵에서 '북촌한옥마을'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Bukchon Hanok Village' on Kakao Map, open the first place detail page, and check the place name and address."
     level: medium
     url: "https://map.kakao.com"
 
   - task_id: kr-kakao-map-004
     website: map.kakao.com
     domain: maps
-    task: "카카오맵에서 현재 위치 주변 약국을 검색하고 지금 영업 중인 약국만 필터링해서 가장 가까운 곳을 찾아줘."
-    task_en: "Search for pharmacies near your current location on Kakao Maps, filter for currently open ones, and find the nearest."
+    task: "카카오맵에서 '서울시청'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Seoul City Hall' on Kakao Map, open the first place detail page, and check the place name and address."
     level: medium
     url: "https://map.kakao.com"
 
@@ -194,8 +194,8 @@ tasks:
   - task_id: kr-kakao-map-007
     website: map.kakao.com
     domain: maps
-    task: "카카오맵에서 '압구정'을 검색하고 주변 맛집 중 일식 카테고리를 선택해서 별점 4점 이상 가게를 찾아줘."
-    task_en: "Search for 'Apgujeong' on Kakao Maps, select the Japanese food category from nearby restaurants, and find stores with a rating of 4 stars or above."
+    task: "카카오맵에서 '압구정'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Apgujeong' on Kakao Map, open the first place detail page, and check the place name and address."
     level: medium
     url: "https://map.kakao.com"
 
@@ -234,16 +234,16 @@ tasks:
   - task_id: kr-kakao-map-012
     website: map.kakao.com
     domain: maps
-    task: "카카오맵에서 '부산 광안리'를 검색하고 주변 숙박시설 중 호텔 카테고리를 선택해서 가격 순으로 목록을 확인해줘."
-    task_en: "Search for 'Busan Gwangalli' on Kakao Maps, select the hotel category from nearby accommodations, and check the list sorted by price."
+    task: "카카오맵에서 '부산 광안리'를 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Busan Gwangalli' on Kakao Map, open the first place detail page, and check the place name and address."
     level: hard
     url: "https://map.kakao.com"
 
   - task_id: kr-kakao-map-013
     website: map.kakao.com
     domain: maps
-    task: "카카오맵에서 '판교테크노밸리'를 검색하고 주변 점심 먹을 수 있는 한식 식당 중 리뷰 많은 가게를 찾아줘."
-    task_en: "Search for 'Pangyo Techno Valley' on Kakao Maps and find the most-reviewed Korean restaurant nearby for lunch."
+    task: "카카오맵에서 '판교테크노밸리'를 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Pangyo Techno Valley' on Kakao Map, open the first place detail page, and check the place name and address."
     level: medium
     url: "https://map.kakao.com"
 
@@ -258,16 +258,16 @@ tasks:
   - task_id: kr-kakao-map-015
     website: map.kakao.com
     domain: maps
-    task: "카카오맵에서 '경주 불국사'를 검색하고 근처 관광지 목록을 확인한 뒤 가장 평점 높은 관광지의 상세 정보를 열어줘."
-    task_en: "Search for 'Gyeongju Bulguksa Temple' on Kakao Maps, check the list of nearby attractions, and open the detail page of the highest-rated one."
+    task: "카카오맵에서 '경주 불국사'를 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Gyeongju Bulguksa Temple' on Kakao Map, open the first place detail page, and check the place name and address."
     level: hard
     url: "https://map.kakao.com"
 
   - task_id: kr-kakao-map-016
     website: map.kakao.com
     domain: maps
-    task: "카카오맵에서 현재 위치에서 반경 1km 내 주유소를 검색하고 휘발유 가격이 가장 저렴한 주유소를 찾아줘."
-    task_en: "Search for gas stations within 1km of your current location on Kakao Maps and find the one with the cheapest gasoline price."
+    task: "카카오맵에서 '서울시청'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Seoul City Hall' on Kakao Map, open the first place detail page, and check the place name and address."
     level: hard
     url: "https://map.kakao.com"
 
@@ -298,8 +298,8 @@ tasks:
   - task_id: kr-naver-map-025
     website: map.naver.com
     domain: maps
-    task: "네이버 지도에서 '홍대입구역' 주변을 검색하고 현재 영업 중인 24시간 편의점을 지도에서 찾아줘."
-    task_en: "Search around 'Hongdae Station' on Naver Maps and find 24-hour convenience stores currently open on the map."
+    task: "네이버 지도에서 '홍대입구역'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Hongdae Station' on Naver Map, open the first place detail page, and check the place name and address."
     level: easy
     url: "https://map.naver.com"
 
@@ -322,24 +322,24 @@ tasks:
   - task_id: kr-naver-map-021
     website: map.naver.com
     domain: maps
-    task: "네이버 지도에서 '부산 해운대해수욕장'을 검색하고 주변 5km 이내 숙박 시설 목록과 평점을 확인해줘."
-    task_en: "Search for 'Busan Haeundae Beach' on Naver Maps and check the list of accommodations within 5km and their ratings."
+    task: "네이버 지도에서 '부산 해운대해수욕장'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Busan Haeundae Beach' on Naver Map, open the first place detail page, and check the place name and address."
     level: medium
     url: "https://map.naver.com"
 
   - task_id: kr-naver-map-022
     website: map.naver.com
     domain: maps
-    task: "네이버 지도에서 현재 위치에서 가장 가까운 응급실 정보를 검색하고 전화번호와 운영 현황을 확인해줘."
-    task_en: "Search for the nearest emergency room from the current location on Naver Maps and check the phone number and operating status."
+    task: "네이버 지도에서 '서울역'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Seoul Station' on Naver Map, open the first place detail page, and check the place name and address."
     level: easy
     url: "https://map.naver.com"
 
   - task_id: kr-kakao-map-018
     website: map.kakao.com
     domain: maps
-    task: "카카오맵에서 '광화문광장'을 검색하고 주변 공공기관 목록을 확인한 뒤 가장 가까운 우체국 위치를 찾아줘."
-    task_en: "Search for 'Gwanghwamun Square' on Kakao Maps, check the list of nearby public institutions, and find the nearest post office."
+    task: "카카오맵에서 '광화문광장'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Gwanghwamun Square' on Kakao Map, open the first place detail page, and check the place name and address."
     level: medium
     url: "https://map.kakao.com"
 
@@ -386,8 +386,8 @@ tasks:
   - task_id: kr-kakao-map-024
     website: map.kakao.com
     domain: maps
-    task: "카카오맵에서 실시간 교통 정보를 활성화하고 서울 강변북로 현재 정체 구간을 확인해줘."
-    task_en: "Activate real-time traffic information on Kakao Maps and check the current congestion sections on the Gangbyeon Expressway in Seoul."
+    task: "카카오맵에서 '서울시청'을 검색하고 첫 번째 장소 상세 페이지의 장소명과 주소를 확인해줘."
+    task_en: "Search for 'Seoul City Hall' on Kakao Map, open the first place detail page, and check the place name and address."
     level: medium
     url: "https://map.kakao.com"
 

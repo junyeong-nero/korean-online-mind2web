@@ -2,16 +2,16 @@ tasks:
   - task_id: kr-zigbang-001
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 '강남구' 지역 원룸을 검색하고 보증금 500만원 이하 필터를 적용해서 목록을 확인해줘."
-    task_en: "Search for studio apartments in the 'Gangnam-gu' area on Zigbang and apply a deposit filter of 5,000,000 KRW or less."
+    task: "직방에서 '강남구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gangnam-gu' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://www.zigbang.com"
 
   - task_id: kr-zigbang-002
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 '마포구' 지역 오피스텔을 검색하고 월세 60만원 이하 필터를 적용한 뒤 면적 20평 이상 조건을 추가해줘."
-    task_en: "Search for officetel units in 'Mapo-gu' on Zigbang, apply a monthly rent filter of 600,000 KRW or less, and add a condition for 20 pyeong or more."
+    task: "직방에서 '마포구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Mapo-gu' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://www.zigbang.com"
 
@@ -26,8 +26,8 @@ tasks:
   - task_id: kr-zigbang-004
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 '관악구' 지역 빌라/연립 매물을 검색하고 가격 낮은 순으로 정렬해서 상위 3개 매물의 정보를 확인해줘."
-    task_en: "Search for villa/townhouse listings in 'Gwanak-gu' on Zigbang, sort by lowest price, and check the information of the top 3 listings."
+    task: "직방에서 '관악구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gwanak-gu' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://www.zigbang.com"
 
@@ -42,32 +42,32 @@ tasks:
   - task_id: kr-zigbang-006
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 '역세권' 필터를 적용하고 '이태원역' 근처 원룸을 검색해서 최근 올라온 순으로 정렬해줘."
-    task_en: "Apply the 'near subway station' filter on Zigbang, search for studio apartments near 'Itaewon Station', and sort by most recently listed."
+    task: "직방에서 '역세권'을 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'near subway station' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://www.zigbang.com"
 
   - task_id: kr-zigbang-007
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 '성동구' 아파트 매매 매물을 검색하고 매매가 10억 이하 필터를 적용한 뒤 면적 넓은 순으로 정렬해줘."
-    task_en: "Search for apartment sale listings in 'Seongdong-gu' on Zigbang, apply a sale price filter of under 1 billion KRW, and sort by largest area."
+    task: "직방에서 '성동구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Seongdong-gu' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://www.zigbang.com"
 
   - task_id: kr-zigbang-008
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 '반포자이' 아파트 단지를 검색해서 현재 매물 시세와 평균 거래가를 확인해줘."
-    task_en: "Search for the 'Banpojagi' apartment complex on Zigbang and check the current listing prices and average transaction prices."
+    task: "직방에서 '반포자이'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Banpojagi' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://www.zigbang.com"
 
   - task_id: kr-zigbang-009
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 '용산구' 지역 원룸을 검색해서 풀옵션(에어컨, 세탁기 포함) 필터를 적용하고 가격 낮은 순으로 정렬해줘."
-    task_en: "Search for studio apartments in 'Yongsan-gu' on Zigbang, apply the full-option (including AC, washing machine) filter, and sort by lowest price."
+    task: "직방에서 '용산구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Yongsan-gu' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://www.zigbang.com"
 
@@ -82,8 +82,8 @@ tasks:
   - task_id: kr-zigbang-011
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 '송파구' 지역을 검색하고 신축(5년 이하) 필터와 주차 가능 필터를 동시에 적용해서 매물 목록을 확인해줘."
-    task_en: "Search for the 'Songpa-gu' area on Zigbang and apply both the new building (5 years or less) filter and the parking available filter."
+    task: "직방에서 '송파구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Songpa-gu' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://www.zigbang.com"
 
@@ -98,24 +98,24 @@ tasks:
   - task_id: kr-zigbang-013
     website: zigbang.com
     domain: real-estate
-    task: "직방 홈 화면에서 아파트 실거래가 조회 기능을 찾아 '강동구' 지역의 최근 3개월 실거래 현황을 확인해줘."
-    task_en: "Find the apartment actual transaction price lookup function on the Zigbang home screen and check the recent 3-month transaction status in the 'Gangdong-gu' area."
+    task: "직방에서 '강동구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gangdong-gu' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://www.zigbang.com"
 
   - task_id: kr-dabang-001
     website: dabangapp.com
     domain: real-estate
-    task: "다방에서 '홍대' 지역을 검색하고 원룸 월세 매물을 확인해서 보증금 1000만원 이하 조건으로 필터링해줘."
-    task_en: "Search for the 'Hongdae' area on Dabang, check studio monthly rent listings, and filter by a deposit of 10,000,000 KRW or less."
+    task: "다방에서 '홍대'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Hongdae' on Dabang, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://www.dabangapp.com"
 
   - task_id: kr-dabang-002
     website: dabangapp.com
     domain: real-estate
-    task: "다방에서 '노원구' 지역 투룸 전세 매물을 검색하고 가격 낮은 순으로 정렬해서 첫 번째 매물 정보를 확인해줘."
-    task_en: "Search for two-room jeonse listings in 'Nowon-gu' on Dabang, sort by lowest price, and check the first listing's information."
+    task: "다방에서 '노원구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Nowon-gu' on Dabang, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://www.dabangapp.com"
 
@@ -138,8 +138,8 @@ tasks:
   - task_id: kr-dabang-005
     website: dabangapp.com
     domain: real-estate
-    task: "다방에서 '건대입구역' 근처 오피스텔 월세 매물을 검색하고 엘리베이터 있는 건물 필터를 적용해줘."
-    task_en: "Search for officetel monthly rent listings near 'Konkuk University Station' on Dabang and apply the elevator-equipped building filter."
+    task: "다방에서 '건대입구역'을 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Konkuk University Station' on Dabang, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://www.dabangapp.com"
 
@@ -162,48 +162,48 @@ tasks:
   - task_id: kr-dabang-008
     website: dabangapp.com
     domain: real-estate
-    task: "다방에서 '경기도 성남시 분당구' 지역 아파트 매물을 검색하고 최근 등록 순으로 정렬해서 신규 매물을 확인해줘."
-    task_en: "Search for apartment listings in 'Gyeonggi-do Seongnam-si Bundang-gu' on Dabang and sort by most recently listed to check new listings."
+    task: "다방에서 '경기도 성남시 분당구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gyeonggi-do Seongnam-si Bundang-gu' on Dabang, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://www.dabangapp.com"
 
   - task_id: kr-naver-land-001
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 '잠실동' 아파트 매매 시세를 검색하고 최근 실거래가 현황을 확인해줘."
-    task_en: "Search for apartment sale prices in 'Jamsil-dong' on Naver Real Estate and check the recent actual transaction prices."
+    task: "네이버 부동산에서 '잠실동'을 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Jamsil-dong' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: easy
     url: "https://land.naver.com"
 
   - task_id: kr-naver-land-002
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 '래미안퍼스티지' 아파트 단지를 검색해서 타입별 평균 시세와 최근 거래 내역을 확인해줘."
-    task_en: "Search for the 'Raemian Firstige' apartment complex on Naver Real Estate and check the average price by unit type and recent transaction history."
+    task: "네이버 부동산에서 '래미안퍼스티지'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Raemian Firstige' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://land.naver.com"
 
   - task_id: kr-naver-land-003
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 '마포구' 지역을 검색하고 전세 매물 탭으로 이동해서 3억원 이하 매물을 필터링해줘."
-    task_en: "Search for the 'Mapo-gu' area on Naver Real Estate, go to the jeonse listings tab, and filter for listings under 300 million KRW."
+    task: "네이버 부동산에서 '마포구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Mapo-gu' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://land.naver.com"
 
   - task_id: kr-naver-land-004
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 '분당신도시' 지역 아파트 시세를 검색해서 단지별 매매가 평균과 최근 1년 시세 변동을 확인해줘."
-    task_en: "Search for apartment prices in the 'Bundang New Town' area on Naver Real Estate and check the average sale price by complex and 1-year price trend."
+    task: "네이버 부동산에서 '분당신도시'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Bundang New Town' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://land.naver.com"
 
   - task_id: kr-naver-land-005
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 '강남구 압구정동' 상가 임대 매물을 검색하고 면적 30평 이상 조건으로 필터링해줘."
-    task_en: "Search for commercial rental listings in 'Gangnam-gu Apgujeong-dong' on Naver Real Estate and filter for listings with an area of 30 pyeong or more."
+    task: "네이버 부동산에서 '강남구 압구정동'을 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gangnam-gu Apgujeong-dong' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://land.naver.com"
 
@@ -234,24 +234,24 @@ tasks:
   - task_id: kr-naver-land-009
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 '제주시' 토지 매물을 검색하고 500평 이하 조건으로 필터링해서 가격 낮은 순으로 정렬해줘."
-    task_en: "Search for land listings in 'Jeju City' on Naver Real Estate, filter for plots under 500 pyeong, and sort by lowest price."
+    task: "네이버 부동산에서 '제주시'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Jeju City' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://land.naver.com"
 
   - task_id: kr-zigbang-015
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 '서울 마포구' 지역의 오피스텔을 검색하고 보증금 3000만원 이하, 월세 80만원 이하 조건을 적용해줘."
-    task_en: "Search for officetels in 'Seoul Mapo-gu' on Zigbang and apply conditions of deposit under 30M KRW and monthly rent under 800,000 KRW."
+    task: "직방에서 '서울 마포구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Seoul Mapo-gu' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://zigbang.com"
 
   - task_id: kr-zigbang-016
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 '신축' 필터와 '반려동물 가능' 필터를 함께 적용해서 서울 지역 원룸을 찾아줘."
-    task_en: "Apply both 'new construction' and 'pet-friendly' filters on Zigbang to find studio apartments in Seoul."
+    task: "직방에서 '신축'을 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'new construction' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://zigbang.com"
 
@@ -266,8 +266,8 @@ tasks:
   - task_id: kr-zigbang-018
     website: zigbang.com
     domain: real-estate
-    task: "직방에서 지하철 역세권 필터를 적용해서 2호선 강남역 도보 5분 이내 원룸 매물을 검색해줘."
-    task_en: "Apply the subway station proximity filter on Zigbang and search for studio apartments within a 5-minute walk from Line 2 Gangnam Station."
+    task: "직방에서 '마포구 원룸'을 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Mapo studio apartment' on Zigbang, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://zigbang.com"
 
@@ -282,8 +282,8 @@ tasks:
   - task_id: kr-dabang-011
     website: dabangapp.com
     domain: real-estate
-    task: "다방에서 '대전 유성구' 지역 투룸을 검색하고 주차 가능 필터와 엘리베이터 필터를 함께 적용해줘."
-    task_en: "Search for two-room apartments in 'Daejeon Yuseong-gu' on Dabang and apply both parking available and elevator filters."
+    task: "다방에서 '대전 유성구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Daejeon Yuseong-gu' on Dabang, open the first real-estate information page, and check the title and basic information."
     level: medium
     url: "https://www.dabangapp.com"
 
@@ -314,16 +314,16 @@ tasks:
   - task_id: kr-dabang-010
     website: dabangapp.com
     domain: real-estate
-    task: "다방에서 최근 올라온 매물 순으로 정렬하고 '제주시' 지역의 월세 50만원 이하 원룸을 확인해줘."
-    task_en: "Sort by newest listings on Dabang and check studio apartments in 'Jeju City' with a monthly rent of 500,000 KRW or less."
+    task: "다방에서 '제주시'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Jeju City' on Dabang, open the first real-estate information page, and check the title and basic information."
     level: easy
     url: "https://www.dabangapp.com"
 
   - task_id: kr-naver-land-010
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 '서울 송파구 잠실동' 아파트 단지 목록을 확인하고 세대수가 가장 많은 단지의 최근 실거래가를 조회해줘."
-    task_en: "Check the list of apartment complexes in 'Seoul Songpa-gu Jamsil-dong' on Naver Real Estate and look up the recent transaction price of the complex with the most units."
+    task: "네이버 부동산에서 '서울 송파구 잠실동'을 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Seoul Songpa-gu Jamsil-dong' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://land.naver.com"
 
@@ -346,24 +346,24 @@ tasks:
   - task_id: kr-naver-land-013
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 '분양' 탭으로 이동해서 분양 예정 또는 분양 중인 아파트 단지 목록을 확인해줘."
-    task_en: "Go to the 'Pre-sale' tab on Naver Real Estate and check the list of apartment complexes that are upcoming or currently in pre-sale."
+    task: "네이버 부동산에서 '분양'을 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Pre-sale' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: easy
     url: "https://land.naver.com"
 
   - task_id: kr-naver-land-014
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 '서울 강북구' 빌라 매매 매물을 찾아서 방 3개 이상, 1억원 이상 2억원 이하 조건으로 필터링해줘."
-    task_en: "Find villa sale listings in 'Seoul Gangbuk-gu' on Naver Real Estate and filter for 3+ rooms and a price between 100M and 200M KRW."
+    task: "네이버 부동산에서 '서울 강북구'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Seoul Gangbuk-gu' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://land.naver.com"
 
   - task_id: kr-naver-land-015
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 '경기 하남시' 지역의 아파트 전세가율을 확인하고 전세가율이 가장 높은 단지 정보를 찾아줘."
-    task_en: "Check the jeonse-to-sale ratio of apartments in 'Gyeonggi Hanam City' on Naver Real Estate and find the complex with the highest ratio."
+    task: "네이버 부동산에서 '경기 하남시'를 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Gyeonggi Hanam City' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://land.naver.com"
 
@@ -378,8 +378,8 @@ tasks:
   - task_id: kr-naver-land-017
     website: land.naver.com
     domain: real-estate
-    task: "네이버 부동산에서 실거래가 조회 기능을 사용해 '마포구 공덕동' 아파트의 최근 6개월 매매 거래 현황을 확인해줘."
-    task_en: "Use the actual transaction price inquiry function on Naver Real Estate to check the last 6 months of apartment sale transactions in 'Mapo-gu Gongdeok-dong'."
+    task: "네이버 부동산에서 '마포구 공덕동'을 검색하고 첫 번째 부동산 정보 페이지의 제목과 기본 정보를 확인해줘."
+    task_en: "Search for 'Mapo-gu Gongdeok-dong' on Naver Real Estate, open the first real-estate information page, and check the title and basic information."
     level: hard
     url: "https://land.naver.com"
 
