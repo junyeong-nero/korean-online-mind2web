@@ -1,0 +1,401 @@
+tasks:
+  - task_id: kr-naver-terms-001
+    website: terms.naver.com
+    domain: education
+    task: "네이버 지식백과에서 '광합성'을 검색하고 첫 번째 항목 페이지의 제목과 기본 설명을 확인해줘."
+    task_en: "Search for 'photosynthesis' on Naver Knowledge Encyclopedia, open the first entry page, and check the title and basic description."
+    level: easy
+    url: "https://terms.naver.com"
+
+  - task_id: kr-naver-terms-002
+    website: terms.naver.com
+    domain: education
+    task: "네이버 지식백과에서 '조선 세종'을 검색하고 첫 번째 항목 페이지의 제목과 기본 설명을 확인해줘."
+    task_en: "Search for 'King Sejong of Joseon' on Naver Knowledge Encyclopedia, open the first entry page, and check the title and basic description."
+    level: medium
+    url: "https://terms.naver.com"
+
+  - task_id: kr-naver-terms-003
+    website: terms.naver.com
+    domain: education
+    task: "네이버 지식백과에서 '인공지능'을 검색하고 첫 번째 항목 페이지의 제목과 기본 설명을 확인해줘."
+    task_en: "Search for 'artificial intelligence' on Naver Knowledge Encyclopedia, open the first entry page, and check the title and basic description."
+    level: medium
+    url: "https://terms.naver.com"
+
+  - task_id: kr-naver-terms-004
+    website: terms.naver.com
+    domain: education
+    task: "네이버 지식백과에서 '미세먼지'를 검색하고 첫 번째 항목 페이지의 제목과 기본 설명을 확인해줘."
+    task_en: "Search for 'fine dust' on Naver Knowledge Encyclopedia, open the first entry page, and check the title and basic description."
+    level: hard
+    url: "https://terms.naver.com"
+
+  - task_id: kr-naver-terms-005
+    website: terms.naver.com
+    domain: education
+    task: "네이버 지식백과에서 '한글 창제'를 검색하고 첫 번째 항목 페이지의 제목과 기본 설명을 확인해줘."
+    task_en: "Search for 'creation of Hangul' on Naver Knowledge Encyclopedia, open the first entry page, and check the title and basic description."
+    level: easy
+    url: "https://terms.naver.com"
+
+  - task_id: kr-naver-terms-006
+    website: terms.naver.com
+    domain: education
+    task: "네이버 지식백과에서 '판소리'를 검색하고 첫 번째 항목 페이지의 제목과 기본 설명을 확인해줘."
+    task_en: "Search for 'pansori' on Naver Knowledge Encyclopedia, open the first entry page, and check the title and basic description."
+    level: medium
+    url: "https://terms.naver.com"
+
+  - task_id: kr-naver-terms-007
+    website: terms.naver.com
+    domain: education
+    task: "네이버 지식백과에서 '블록체인'을 검색하고 첫 번째 항목 페이지의 제목과 기본 설명을 확인해줘."
+    task_en: "Search for 'blockchain' on Naver Knowledge Encyclopedia, open the first entry page, and check the title and basic description."
+    level: hard
+    url: "https://terms.naver.com"
+
+  - task_id: kr-naver-terms-008
+    website: terms.naver.com
+    domain: education
+    task: "네이버 지식백과에서 '독도'를 검색하고 첫 번째 항목 페이지의 제목과 기본 설명을 확인해줘."
+    task_en: "Search for 'Dokdo' on Naver Knowledge Encyclopedia, open the first entry page, and check the title and basic description."
+    level: medium
+    url: "https://terms.naver.com"
+
+  - task_id: kr-naver-terms-009
+    website: terms.naver.com
+    domain: education
+    task: "네이버 지식백과에서 '세포 분열'을 검색하고 첫 번째 항목 페이지의 제목과 기본 설명을 확인해줘."
+    task_en: "Search for 'cell division' on Naver Knowledge Encyclopedia, open the first entry page, and check the title and basic description."
+    level: easy
+    url: "https://terms.naver.com"
+
+  - task_id: kr-naver-terms-010
+    website: terms.naver.com
+    domain: education
+    task: "네이버 지식백과에서 '르네상스'를 검색하고 첫 번째 항목 페이지의 제목과 기본 설명을 확인해줘."
+    task_en: "Search for 'Renaissance' on Naver Knowledge Encyclopedia, open the first entry page, and check the title and basic description."
+    level: hard
+    url: "https://terms.naver.com"
+
+  - task_id: kr-wikidocs-001
+    website: wikidocs.net
+    domain: education
+    task: "위키독스에서 '파이썬 기초'를 검색하고 첫 번째 문서 페이지의 제목과 목차를 확인해줘."
+    task_en: "Search for 'Python basics' on WikiDocs, open the first document page, and check the title and table of contents."
+    level: easy
+    url: "https://wikidocs.net"
+
+  - task_id: kr-wikidocs-002
+    website: wikidocs.net
+    domain: education
+    task: "위키독스에서 '자료구조'를 검색하고 첫 번째 문서 페이지의 제목과 목차를 확인해줘."
+    task_en: "Search for 'data structures' on WikiDocs, open the first document page, and check the title and table of contents."
+    level: medium
+    url: "https://wikidocs.net"
+
+  - task_id: kr-wikidocs-003
+    website: wikidocs.net
+    domain: education
+    task: "위키독스에서 '정규표현식'을 검색하고 첫 번째 문서 페이지의 제목과 목차를 확인해줘."
+    task_en: "Search for 'regular expressions' on WikiDocs, open the first document page, and check the title and table of contents."
+    level: medium
+    url: "https://wikidocs.net"
+
+  - task_id: kr-wikidocs-004
+    website: wikidocs.net
+    domain: education
+    task: "위키독스에서 '장고 튜토리얼'을 검색하고 첫 번째 문서 페이지의 제목과 목차를 확인해줘."
+    task_en: "Search for 'Django tutorial' on WikiDocs, open the first document page, and check the title and table of contents."
+    level: hard
+    url: "https://wikidocs.net"
+
+  - task_id: kr-wikidocs-005
+    website: wikidocs.net
+    domain: education
+    task: "위키독스에서 '머신러닝'을 검색하고 첫 번째 문서 페이지의 제목과 목차를 확인해줘."
+    task_en: "Search for 'machine learning' on WikiDocs, open the first document page, and check the title and table of contents."
+    level: easy
+    url: "https://wikidocs.net"
+
+  - task_id: kr-wikidocs-006
+    website: wikidocs.net
+    domain: education
+    task: "위키독스에서 '깃 사용법'을 검색하고 첫 번째 문서 페이지의 제목과 목차를 확인해줘."
+    task_en: "Search for 'Git usage' on WikiDocs, open the first document page, and check the title and table of contents."
+    level: medium
+    url: "https://wikidocs.net"
+
+  - task_id: kr-wikidocs-007
+    website: wikidocs.net
+    domain: education
+    task: "위키독스에서 'SQL 기초'를 검색하고 첫 번째 문서 페이지의 제목과 목차를 확인해줘."
+    task_en: "Search for 'SQL basics' on WikiDocs, open the first document page, and check the title and table of contents."
+    level: hard
+    url: "https://wikidocs.net"
+
+  - task_id: kr-wikidocs-008
+    website: wikidocs.net
+    domain: education
+    task: "위키독스에서 '리눅스 명령어'를 검색하고 첫 번째 문서 페이지의 제목과 목차를 확인해줘."
+    task_en: "Search for 'Linux commands' on WikiDocs, open the first document page, and check the title and table of contents."
+    level: medium
+    url: "https://wikidocs.net"
+
+  - task_id: kr-wikidocs-009
+    website: wikidocs.net
+    domain: education
+    task: "위키독스에서 '자바스크립트'를 검색하고 첫 번째 문서 페이지의 제목과 목차를 확인해줘."
+    task_en: "Search for 'JavaScript' on WikiDocs, open the first document page, and check the title and table of contents."
+    level: easy
+    url: "https://wikidocs.net"
+
+  - task_id: kr-wikidocs-010
+    website: wikidocs.net
+    domain: education
+    task: "위키독스에서 '알고리즘'을 검색하고 첫 번째 문서 페이지의 제목과 목차를 확인해줘."
+    task_en: "Search for 'algorithms' on WikiDocs, open the first document page, and check the title and table of contents."
+    level: hard
+    url: "https://wikidocs.net"
+
+  - task_id: kr-kocw-001
+    website: kocw.net
+    domain: education
+    task: "KOCW에서 '선형대수'를 검색하고 첫 번째 강의 정보 페이지의 강의명과 제공 기관을 확인해줘."
+    task_en: "Search for 'linear algebra' on KOCW, open the first course information page, and check the course title and provider."
+    level: easy
+    url: "https://www.kocw.net"
+
+  - task_id: kr-kocw-002
+    website: kocw.net
+    domain: education
+    task: "KOCW에서 '운영체제'를 검색하고 첫 번째 강의 정보 페이지의 강의명과 제공 기관을 확인해줘."
+    task_en: "Search for 'OS concepts' on KOCW, open the first course information page, and check the course title and provider."
+    level: medium
+    url: "https://www.kocw.net"
+
+  - task_id: kr-kocw-003
+    website: kocw.net
+    domain: education
+    task: "KOCW에서 '자료구조'를 검색하고 첫 번째 강의 정보 페이지의 강의명과 제공 기관을 확인해줘."
+    task_en: "Search for 'data structures' on KOCW, open the first course information page, and check the course title and provider."
+    level: medium
+    url: "https://www.kocw.net"
+
+  - task_id: kr-kocw-004
+    website: kocw.net
+    domain: education
+    task: "KOCW에서 '미적분학'을 검색하고 첫 번째 강의 정보 페이지의 강의명과 제공 기관을 확인해줘."
+    task_en: "Search for 'calculus' on KOCW, open the first course information page, and check the course title and provider."
+    level: hard
+    url: "https://www.kocw.net"
+
+  - task_id: kr-kocw-005
+    website: kocw.net
+    domain: education
+    task: "KOCW에서 '컴퓨터 네트워크'를 검색하고 첫 번째 강의 정보 페이지의 강의명과 제공 기관을 확인해줘."
+    task_en: "Search for 'computer networks' on KOCW, open the first course information page, and check the course title and provider."
+    level: easy
+    url: "https://www.kocw.net"
+
+  - task_id: kr-kocw-006
+    website: kocw.net
+    domain: education
+    task: "KOCW에서 '확률과 통계'를 검색하고 첫 번째 강의 정보 페이지의 강의명과 제공 기관을 확인해줘."
+    task_en: "Search for 'probability and statistics' on KOCW, open the first course information page, and check the course title and provider."
+    level: medium
+    url: "https://www.kocw.net"
+
+  - task_id: kr-kocw-007
+    website: kocw.net
+    domain: education
+    task: "KOCW에서 '데이터베이스'를 검색하고 첫 번째 강의 정보 페이지의 강의명과 제공 기관을 확인해줘."
+    task_en: "Search for 'database' on KOCW, open the first course information page, and check the course title and provider."
+    level: hard
+    url: "https://www.kocw.net"
+
+  - task_id: kr-kocw-008
+    website: kocw.net
+    domain: education
+    task: "KOCW에서 '경제학 원론'을 검색하고 첫 번째 강의 정보 페이지의 강의명과 제공 기관을 확인해줘."
+    task_en: "Search for 'principles of economics' on KOCW, open the first course information page, and check the course title and provider."
+    level: medium
+    url: "https://www.kocw.net"
+
+  - task_id: kr-kocw-009
+    website: kocw.net
+    domain: education
+    task: "KOCW에서 '심리학'을 검색하고 첫 번째 강의 정보 페이지의 강의명과 제공 기관을 확인해줘."
+    task_en: "Search for 'psychology' on KOCW, open the first course information page, and check the course title and provider."
+    level: easy
+    url: "https://www.kocw.net"
+
+  - task_id: kr-kocw-010
+    website: kocw.net
+    domain: education
+    task: "KOCW에서 '물리학'을 검색하고 첫 번째 강의 정보 페이지의 강의명과 제공 기관을 확인해줘."
+    task_en: "Search for 'physics' on KOCW, open the first course information page, and check the course title and provider."
+    level: hard
+    url: "https://www.kocw.net"
+
+  - task_id: kr-ebs-001
+    website: ebs.co.kr
+    domain: education
+    task: "EBS에서 '수학 개념'을 검색하고 첫 번째 학습 자료 페이지의 제목과 대상 학년 정보를 확인해줘."
+    task_en: "Search for 'math concepts' on EBS, open the first learning material page, and check the title and target grade information."
+    level: easy
+    url: "https://www.ebs.co.kr"
+
+  - task_id: kr-ebs-002
+    website: ebs.co.kr
+    domain: education
+    task: "EBS에서 '영어 문법'을 검색하고 첫 번째 학습 자료 페이지의 제목과 대상 학년 정보를 확인해줘."
+    task_en: "Search for 'English grammar' on EBS, open the first learning material page, and check the title and target grade information."
+    level: medium
+    url: "https://www.ebs.co.kr"
+
+  - task_id: kr-ebs-003
+    website: ebs.co.kr
+    domain: education
+    task: "EBS에서 '한국사'를 검색하고 첫 번째 학습 자료 페이지의 제목과 대상 학년 정보를 확인해줘."
+    task_en: "Search for 'Korean history' on EBS, open the first learning material page, and check the title and target grade information."
+    level: medium
+    url: "https://www.ebs.co.kr"
+
+  - task_id: kr-ebs-004
+    website: ebs.co.kr
+    domain: education
+    task: "EBS에서 '과학 탐구'를 검색하고 첫 번째 학습 자료 페이지의 제목과 대상 학년 정보를 확인해줘."
+    task_en: "Search for 'science inquiry' on EBS, open the first learning material page, and check the title and target grade information."
+    level: hard
+    url: "https://www.ebs.co.kr"
+
+  - task_id: kr-ebs-005
+    website: ebs.co.kr
+    domain: education
+    task: "EBS에서 '국어 문학'을 검색하고 첫 번째 학습 자료 페이지의 제목과 대상 학년 정보를 확인해줘."
+    task_en: "Search for 'Korean literature' on EBS, open the first learning material page, and check the title and target grade information."
+    level: easy
+    url: "https://www.ebs.co.kr"
+
+  - task_id: kr-ebs-006
+    website: ebs.co.kr
+    domain: education
+    task: "EBS에서 '세계사'를 검색하고 첫 번째 학습 자료 페이지의 제목과 대상 학년 정보를 확인해줘."
+    task_en: "Search for 'world history' on EBS, open the first learning material page, and check the title and target grade information."
+    level: medium
+    url: "https://www.ebs.co.kr"
+
+  - task_id: kr-ebs-007
+    website: ebs.co.kr
+    domain: education
+    task: "EBS에서 '중학 수학'을 검색하고 첫 번째 학습 자료 페이지의 제목과 대상 학년 정보를 확인해줘."
+    task_en: "Search for 'middle school math' on EBS, open the first learning material page, and check the title and target grade information."
+    level: hard
+    url: "https://www.ebs.co.kr"
+
+  - task_id: kr-ebs-008
+    website: ebs.co.kr
+    domain: education
+    task: "EBS에서 '고등 영어'를 검색하고 첫 번째 학습 자료 페이지의 제목과 대상 학년 정보를 확인해줘."
+    task_en: "Search for 'high school English' on EBS, open the first learning material page, and check the title and target grade information."
+    level: medium
+    url: "https://www.ebs.co.kr"
+
+  - task_id: kr-ebs-009
+    website: ebs.co.kr
+    domain: education
+    task: "EBS에서 '사회 문화'를 검색하고 첫 번째 학습 자료 페이지의 제목과 대상 학년 정보를 확인해줘."
+    task_en: "Search for 'society and culture' on EBS, open the first learning material page, and check the title and target grade information."
+    level: easy
+    url: "https://www.ebs.co.kr"
+
+  - task_id: kr-ebs-010
+    website: ebs.co.kr
+    domain: education
+    task: "EBS에서 '화학 반응'을 검색하고 첫 번째 학습 자료 페이지의 제목과 대상 학년 정보를 확인해줘."
+    task_en: "Search for 'chemical reactions' on EBS, open the first learning material page, and check the title and target grade information."
+    level: hard
+    url: "https://www.ebs.co.kr"
+
+  - task_id: kr-khan-001
+    website: khanacademy.org
+    domain: education
+    task: "칸아카데미에서 '일차방정식'을 검색하고 첫 번째 학습 페이지의 제목과 핵심 주제를 확인해줘."
+    task_en: "Search for 'linear equations' on Khan Academy, open the first learning page, and check the title and main topic."
+    level: easy
+    url: "https://ko.khanacademy.org"
+
+  - task_id: kr-khan-002
+    website: khanacademy.org
+    domain: education
+    task: "칸아카데미에서 '분수'를 검색하고 첫 번째 학습 페이지의 제목과 핵심 주제를 확인해줘."
+    task_en: "Search for 'fractions' on Khan Academy, open the first learning page, and check the title and main topic."
+    level: medium
+    url: "https://ko.khanacademy.org"
+
+  - task_id: kr-khan-003
+    website: khanacademy.org
+    domain: education
+    task: "칸아카데미에서 '기하'를 검색하고 첫 번째 학습 페이지의 제목과 핵심 주제를 확인해줘."
+    task_en: "Search for 'geometry' on Khan Academy, open the first learning page, and check the title and main topic."
+    level: medium
+    url: "https://ko.khanacademy.org"
+
+  - task_id: kr-khan-004
+    website: khanacademy.org
+    domain: education
+    task: "칸아카데미에서 '확률'을 검색하고 첫 번째 학습 페이지의 제목과 핵심 주제를 확인해줘."
+    task_en: "Search for 'probability' on Khan Academy, open the first learning page, and check the title and main topic."
+    level: hard
+    url: "https://ko.khanacademy.org"
+
+  - task_id: kr-khan-005
+    website: khanacademy.org
+    domain: education
+    task: "칸아카데미에서 '미분'을 검색하고 첫 번째 학습 페이지의 제목과 핵심 주제를 확인해줘."
+    task_en: "Search for 'derivatives' on Khan Academy, open the first learning page, and check the title and main topic."
+    level: easy
+    url: "https://ko.khanacademy.org"
+
+  - task_id: kr-khan-006
+    website: khanacademy.org
+    domain: education
+    task: "칸아카데미에서 '적분'을 검색하고 첫 번째 학습 페이지의 제목과 핵심 주제를 확인해줘."
+    task_en: "Search for 'integrals' on Khan Academy, open the first learning page, and check the title and main topic."
+    level: medium
+    url: "https://ko.khanacademy.org"
+
+  - task_id: kr-khan-007
+    website: khanacademy.org
+    domain: education
+    task: "칸아카데미에서 '통계'를 검색하고 첫 번째 학습 페이지의 제목과 핵심 주제를 확인해줘."
+    task_en: "Search for 'statistics' on Khan Academy, open the first learning page, and check the title and main topic."
+    level: hard
+    url: "https://ko.khanacademy.org"
+
+  - task_id: kr-khan-008
+    website: khanacademy.org
+    domain: education
+    task: "칸아카데미에서 '함수'를 검색하고 첫 번째 학습 페이지의 제목과 핵심 주제를 확인해줘."
+    task_en: "Search for 'functions' on Khan Academy, open the first learning page, and check the title and main topic."
+    level: medium
+    url: "https://ko.khanacademy.org"
+
+  - task_id: kr-khan-009
+    website: khanacademy.org
+    domain: education
+    task: "칸아카데미에서 '삼각함수'를 검색하고 첫 번째 학습 페이지의 제목과 핵심 주제를 확인해줘."
+    task_en: "Search for 'trigonometric functions' on Khan Academy, open the first learning page, and check the title and main topic."
+    level: easy
+    url: "https://ko.khanacademy.org"
+
+  - task_id: kr-khan-010
+    website: khanacademy.org
+    domain: education
+    task: "칸아카데미에서 '행렬'을 검색하고 첫 번째 학습 페이지의 제목과 핵심 주제를 확인해줘."
+    task_en: "Search for 'matrices' on Khan Academy, open the first learning page, and check the title and main topic."
+    level: hard
+    url: "https://ko.khanacademy.org"
+

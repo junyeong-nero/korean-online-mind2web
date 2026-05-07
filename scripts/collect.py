@@ -33,7 +33,7 @@ def build_parser() -> argparse.ArgumentParser:
     group.add_argument(
         "--domain",
         metavar="DOMAIN",
-        help="Collect all tasks in a domain (ecommerce | finance | food_delivery | maps | government)",
+        help="Collect all tasks in a domain (ecommerce | education | finance | maps | government)",
     )
     group.add_argument(
         "--list",

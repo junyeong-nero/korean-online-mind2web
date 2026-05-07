@@ -20,9 +20,8 @@ _DATA_DIR = _PROJECT_ROOT / "data" / "raw"
 _DOMAIN_FILE_MAP: dict[str, str] = {
     "ecommerce": "ecommerce.yaml",
     "e-commerce": "ecommerce.yaml",
+    "education": "education.yaml",
     "finance": "finance.yaml",
-    "food_delivery": "food_delivery.yaml",
-    "food-delivery": "food_delivery.yaml",
     "maps": "maps.yaml",
     "government": "government.yaml",
     "entertainment": "entertainment.yaml",

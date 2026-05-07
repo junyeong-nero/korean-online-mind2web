@@ -82,12 +82,14 @@ dataset_info:
 | 카카오페이 | kakaopay.com | 결제 내역, 자산 현황 |
 | 네이버 증권 | finance.naver.com | 주가 조회, 종목 검색 |
 
-### Food Delivery
+### Education & Reference
 | Site | URL | Tasks |
 |------|-----|-------|
-| 배달의민족 | baemin.com | 음식점 검색, 주문, 리뷰 조회 |
-| 요기요 | yogiyo.co.kr | 카테고리 탐색, 주문 |
-| 쿠팡이츠 | coupangeats.com | 음식 검색, 장바구니 |
+| 네이버 지식백과 | terms.naver.com | 개념 검색, 항목 설명 확인 |
+| 위키독스 | wikidocs.net | 문서 검색, 목차 확인 |
+| KOCW | kocw.net | 공개 강의 검색, 강의 정보 확인 |
+| EBS | ebs.co.kr | 학습 자료 검색, 대상 학년 확인 |
+| 칸아카데미 | khanacademy.org | 학습 주제 검색, 핵심 주제 확인 |
 
 ### Maps & Local
 | Site | URL | Tasks |
