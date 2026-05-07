@@ -272,6 +272,23 @@ dataset_info:
 
 ## Usage
 
+### Validate Task Definitions
+
+`tasks/*.yaml` can be checked before collection or upload without mutating the
+task files:
+
+```bash
+python scripts/validate_tasks.py
+python scripts/validate_tasks.py --format json
+python scripts/validate_tasks.py --strict
+python scripts/validate_tasks.py --check-urls
+```
+
+Default validation is offline and performs schema, duplicate ID, distribution,
+and reproducible-executability heuristic checks. `--check-urls` is the only mode
+that performs network requests. `--strict` exits non-zero when any `error`,
+`blocked`, or `warning` task remains.
+
 ### Load via HuggingFace Datasets
 
 ```python
